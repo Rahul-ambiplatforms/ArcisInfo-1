@@ -7,7 +7,7 @@ import { captureAttribution, trackContactClick } from '@/src/utils/track';
 // Floating WhatsApp + click-to-call — the #1 and #2 lead channels for CCTV buyers in India.
 // Pure links (no backend), shown on every public page.
 const PHONE = '+919687779999';
-const WA = 'https://wa.me/919687779999?text=Hi%20ArcisAI%2C%20I%27d%20like%20a%20quote%20for%20AI%20CCTV%20cameras.';
+const WA = 'https://wa.me/917575021188?text=Hi%20ArcisAI%2C%20I%27d%20like%20a%20quote%20for%20AI%20CCTV%20cameras.';
 
 const Btn = ({ href, label, bg, children, isExternal, onClick }) => (
   <Tooltip label={label} placement="left" hasArrow>

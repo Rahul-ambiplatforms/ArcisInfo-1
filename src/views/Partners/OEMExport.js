@@ -11,7 +11,7 @@ const ACCENT_DEEP = '#8266C9';
 const CARD_BG = 'rgba(255,255,255,0.04)';
 const CARD_BORDER = 'rgba(255,255,255,0.12)';
 
-const WA = 'https://wa.me/919687779999?text=' + encodeURIComponent(
+const WA = 'https://wa.me/917575021188?text=' + encodeURIComponent(
   "Hi ArcisAI, I'm interested in international distribution / OEM / white-label partnership. Please share export program details."
 );
 

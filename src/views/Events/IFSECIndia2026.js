@@ -117,7 +117,7 @@ const FAQS = [
   },
   {
     q: 'How can I schedule a meeting with ArcisAI?',
-    a: 'Use the enquiry form on this page — choose “Book a meeting at IFSEC”, add your preferred day and time, and our team will confirm a slot at Booth E-10. You can also reach us on WhatsApp or by phone at +91 96877 79999.',
+    a: 'Use the enquiry form on this page — choose “Book a meeting at IFSEC”, add your preferred day and time, and our team will confirm a slot at Booth E-10. You can also reach us on WhatsApp at +91 75750 21188 or by phone at +91 96877 79999.',
   },
 ];
 
@@ -262,7 +262,7 @@ const IFSECIndia2026 = () => {
   const inlineLink = { color: PURPLE, fontWeight: 600, textDecoration: 'underline', _hover: { color: PURPLE_DEEP } };
   const btnPrimary = { bgColor: PURPLE, hoverBgColor: PURPLE_DEEP, borderColor: PURPLE, hoverBorderColor: PURPLE_DEEP, textColor: 'white', hoverTextColor: 'white' };
   const btnOutline = { bgColor: 'transparent', hoverBgColor: SOFT, borderColor: PURPLE, hoverBorderColor: PURPLE_DEEP, textColor: PURPLE, hoverTextColor: PURPLE_DEEP };
-  const WA = 'https://wa.me/919687779999?text=' + encodeURIComponent(
+  const WA = 'https://wa.me/917575021188?text=' + encodeURIComponent(
     "Hi ArcisAI, I'd like to meet you at IFSEC India 2026 (Booth E-10, Hall 5GF).");
 
   const SectionHeading = (props) => (
@@ -574,7 +574,7 @@ const IFSECIndia2026 = () => {
                 <ListItem display="flex" alignItems="center"><ListIcon as={MdCheckCircle} color={PURPLE} />Compliance guidance for Indian procurement</ListItem>
                 <ListItem display="flex" alignItems="center"><ListIcon as={MdCheckCircle} color={PURPLE} />Live analytics matched to your use case</ListItem>
               </List>
-              <Text color="#777" fontSize="sm">Prefer to talk now? WhatsApp or call +91 96877 79999, or <CLink as={NextLink} href="/contact-us" sx={inlineLink}>contact the team</CLink>.</Text>
+              <Text color="#777" fontSize="sm">Prefer to talk now? WhatsApp +91 75750 21188 or call +91 96877 79999, or <CLink as={NextLink} href="/contact-us" sx={inlineLink}>contact the team</CLink>.</Text>
             </VStack>
             <Box flex={1} w="100%">
               <Box as="form" onSubmit={handleSubmit} bg="white" p={{ base: 5, md: 7 }} borderRadius="2xl" border="1px solid" borderColor={BORDER} boxShadow="sm">
