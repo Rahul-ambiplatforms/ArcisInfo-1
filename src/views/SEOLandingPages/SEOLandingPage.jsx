@@ -1,7 +1,7 @@
 'use client';
 import React from "react";
 import NextLink from "next/link";
-import { Box, Container, Heading, Text, SimpleGrid, VStack, HStack, Button, Accordion, AccordionItem, AccordionButton, AccordionPanel, AccordionIcon, Icon, Flex, Badge, Divider } from "@chakra-ui/react";
+import { Box, Container, Heading, Text, SimpleGrid, VStack, HStack, Button, Accordion, AccordionItem, AccordionButton, AccordionPanel, AccordionIcon, Icon, Flex, Badge, Divider, TableContainer, Table, TableCaption, Thead, Tbody, Tr, Th, Td } from "@chakra-ui/react";
 import Breadcrumbs from "@/src/Components/Breadcrumbs";
 import GA4Direct from "@/src/Components/GA4Direct";
 import { track } from "@/src/utils/track";
@@ -54,9 +54,15 @@ const SEOLandingPage = ({ pageData, slugKey, relatedLinks = [] }) => {
   // /compare, /industry, /resources or /state hub pages to link to as a
   // middle crumb — see the comment in buildSeoPageSchemas.js — so, like the
   // schema, this stays a 2-level trail rather than linking to a 404.
+  //
+  // WiFi audit (2026-12-12, P2-01): an entry may supply `breadcrumbParents`
+  // ([{ name, href }]) for real, live parent pages (e.g. /products,
+  // /wifi-cctv-camera). The same list feeds the BreadcrumbList JSON-LD in
+  // buildSeoPageSchemas.js, so the visible trail and the markup stay identical.
   const crumbs = [
     { name: 'Home', href: '/' },
-    { name: pageData.heroTitle || pageData.title || 'This page' },
+    ...(pageData.breadcrumbParents || []),
+    { name: pageData.breadcrumbName || pageData.heroTitle || pageData.title || 'This page' },
   ];
 
   return (
@@ -68,7 +74,7 @@ const SEOLandingPage = ({ pageData, slugKey, relatedLinks = [] }) => {
         <Box position="absolute" top="0" left="0" right="0" bottom="0" bg={`radial-gradient(circle at 30% 50%, rgba(150,120,225,0.18) 0%, transparent 60%)`} />
         <Container maxW="1200px" position="relative" zIndex={1}>
           <Badge bg="whiteAlpha.200" color="white" px={3} py={1} borderRadius="full" mb={4} fontSize="xs" textTransform="uppercase" letterSpacing="wider">
-            {pageData.category === "city" ? "City Coverage" : pageData.category === "compare" ? "Comparison" : pageData.category === "resources" ? "Resource Guide" : pageData.category === "products" ? "Product" : pageData.category === "state" ? "State Coverage" : "Industry Solution"}
+            {pageData.heroTag || (pageData.category === "city" ? "City Coverage" : pageData.category === "compare" ? "Comparison" : pageData.category === "resources" ? "Resource Guide" : (pageData.category === "products" || pageData.category === "product") ? "Product" : pageData.category === "state" ? "State Coverage" : "Industry Solution")}
           </Badge>
           <Heading as="h1" size={{base: "xl", md: "2xl"}} mb={4} fontWeight="700" lineHeight="1.2">
             {pageData.heroTitle}
@@ -111,6 +117,39 @@ const SEOLandingPage = ({ pageData, slugKey, relatedLinks = [] }) => {
                   </Box>
                 ))}
               </SimpleGrid>
+            )}
+            {/* WiFi audit (2026-12-12, P2-03): optional semantic table
+                ({ caption, headers, rows }) so spec comparisons are real
+                <table> markup that search and AI tools can read. Scrolls
+                inside its own box on small screens. */}
+            {section.table?.rows?.length > 0 && (
+              <TableContainer mb={8} border="1px solid" borderColor={CARD_BORDER} borderRadius="lg" bg={CARD_BG}>
+                <Table size="sm" variant="simple">
+                  {section.table.caption && (
+                    <TableCaption placement="top" color="whiteAlpha.700" textAlign="left" mt={0} mb={2}>{section.table.caption}</TableCaption>
+                  )}
+                  {section.table.headers?.length > 0 && (
+                    <Thead>
+                      <Tr>
+                        {section.table.headers.map((h, i) => (
+                          <Th key={i} scope="col" color={ACCENT} borderColor={CARD_BORDER} whiteSpace="normal">{h}</Th>
+                        ))}
+                      </Tr>
+                    </Thead>
+                  )}
+                  <Tbody>
+                    {section.table.rows.map((row, r) => (
+                      <Tr key={r}>
+                        {row.map((cell, c) => c === 0 ? (
+                          <Th key={c} scope="row" color="white" borderColor={CARD_BORDER} textTransform="none" fontSize="sm" whiteSpace="normal">{cell}</Th>
+                        ) : (
+                          <Td key={c} color="whiteAlpha.900" borderColor={CARD_BORDER} whiteSpace="normal">{cell}</Td>
+                        ))}
+                      </Tr>
+                    ))}
+                  </Tbody>
+                </Table>
+              </TableContainer>
             )}
             {section.features && (
               <SimpleGrid columns={{base: 1, md: 2}} spacing={4}>

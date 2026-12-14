@@ -204,7 +204,7 @@ const seoPageDataGeo = {
 
   "cctv-cameras-gujarat": {
     slug: "/cctv-cameras-gujarat",
-    title: "STQC Certified CCTV Cameras Gujarat | AI Surveillance | ArcisAI",
+    title: "AI CCTV Cameras in Gujarat | BIS-ER Certified | ArcisAI",
     metaDescription: "AI-powered CCTV cameras in Gujarat with STQC & BIS certification. Secure Ahmedabad, Surat, Vadodara with intelligent analytics.",
     keywords: ["CCTV Gujarat", "Ahmedabad surveillance", "Surat security cameras", "Vadodara CCTV", "STQC certified"],
     heroTitle: "Enterprise CCTV Solutions for Gujarat",
@@ -744,7 +744,7 @@ const seoPageDataGeo = {
   // USE-CASE + GEO COMBO PAGES (15)
   "ai-cctv-for-schools-india": {
     slug: "/ai-cctv-for-schools-india",
-    title: "AI CCTV Cameras for Schools in India | STQC Certified | ArcisAI",
+    title: "AI CCTV for Schools in India | Campus Safety | ArcisAI",
     metaDescription: "Smart AI CCTV solutions for schools across India. STQC & BIS certified cameras with student safety, bus tracking, and intrusion detection.",
     keywords: ["school CCTV India", "AI surveillance schools", "student safety cameras", "STQC certified school CCTV"],
     heroTitle: "Intelligent School Security with AI",
@@ -842,7 +842,7 @@ const seoPageDataGeo = {
 
   "ai-cctv-for-factories-india": {
     slug: "/ai-cctv-for-factories-india",
-    title: "AI CCTV for Manufacturing Factories | STQC Certified | ArcisAI",
+    title: "AI CCTV for Manufacturing Factories in India | ArcisAI",
     metaDescription: "AI-powered CCTV for factories across India. STQC & BIS certified with production monitoring, worker safety, and quality assurance.",
     keywords: ["factory CCTV India", "manufacturing surveillance", "production monitoring CCTV", "worker safety cameras"],
     heroTitle: "Manufacturing Intelligence with AI",
@@ -1189,7 +1189,7 @@ const seoPageDataGeo = {
 
   "ai-cctv-for-temples-india": {
     slug: "/ai-cctv-for-temples-india",
-    title: "AI CCTV for Temples & Religious Sites | STQC Certified | ArcisAI",
+    title: "AI CCTV for Temples & Religious Sites | ArcisAI",
     metaDescription: "Respectful AI CCTV for temples and religious institutions. STQC & BIS certified with crowd management and asset protection.",
     keywords: ["temple CCTV India", "religious site surveillance", "crowd management temple", "shrine security cameras"],
     heroTitle: "Sacred Site Security with AI",

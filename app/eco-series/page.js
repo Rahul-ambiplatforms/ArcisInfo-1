@@ -2,7 +2,7 @@ import Series from '@/src/views/Series/Series';
 import { buildHreflang } from '@/src/data/hreflang';
 
 export const metadata = {
-  title: 'ECO-Series Value AI Cameras | Affordable Smart CCTV',
+  title: 'ECO-Series Value AI Cameras | Affordable CCTV',
   description:
     'Explore ArcisAI ECO-Series bullet, dome and PTZ cameras with Wi-Fi, PoE and 4G options. Compare models and request a recommendation.',
   // SEO fix (2026-09-30, SEO-018): removed obsolete meta-keywords tag.
@@ -12,14 +12,14 @@ export const metadata = {
     // the root layout's ' | ArcisAI' template) — it previously said just
     // "... | ArcisAI", dropping the "Affordable Smart CCTV" middle segment,
     // so shared links didn't match what search results/tabs showed.
-    title: 'ECO-Series Value AI Cameras | Affordable Smart CCTV | ArcisAI',
+    title: 'ECO-Series Value AI Cameras | Affordable CCTV | ArcisAI',
     description: 'Affordable AI CCTV cameras with full edge analytics. Value pricing, enterprise quality.',
     url: 'https://arcisai.io/eco-series',
     images: [{ url: '/og/eco-series.jpg', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ECO-Series Value AI Cameras | Affordable Smart CCTV | ArcisAI',
+    title: 'ECO-Series Value AI Cameras | Affordable CCTV | ArcisAI',
     description: 'Affordable AI CCTV cameras with full edge analytics. Value pricing, enterprise quality.',
     images: ['/og/eco-series.jpg'],
   },

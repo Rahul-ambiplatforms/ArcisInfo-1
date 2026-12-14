@@ -135,6 +135,15 @@ const FAQHub = () => {
           <Text color="gray.400" mb={6}>
             Our team is ready to help you find the right AI surveillance solution for your enterprise.
           </Text>
+          {/* WiFi audit (2026-12-12, P1-04): crawlable links to the main product hubs */}
+          <Text color="gray.400" mb={6} fontSize="sm">
+            Browse the range:{' '}
+            <Box as="a" href="/wifi-cctv-camera" color="#00d4ff" textDecoration="underline">WiFi CCTV camera range</Box>
+            {' · '}
+            <Box as="a" href="/4g-cctv-camera" color="#00d4ff" textDecoration="underline">4G CCTV cameras</Box>
+            {' · '}
+            <Box as="a" href="/products" color="#00d4ff" textDecoration="underline">All products</Box>
+          </Text>
           <HStack spacing={4} justify="center" flexWrap="wrap">
             <Box as="a" href="/contact-us" bg="#00d4ff" color="black" px={8} py={3} borderRadius="full" fontWeight="bold" _hover={{ bg: '#00b8d9' }} fontFamily="WixMadeforDisplay">
               Contact Sales

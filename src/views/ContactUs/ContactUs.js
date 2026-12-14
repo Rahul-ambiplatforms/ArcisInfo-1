@@ -55,6 +55,24 @@ const ContactSection = () => {
       if (t === "partner" || t === "distributor") {
         setFormData((prev) => (prev.customerType ? prev : { ...prev, customerType: "Distributor" }));
       }
+      // WiFi audit (2026-12-12, P1-05): product CTAs link here with
+      // ?interest=<page>, e.g. /contact-us?interest=wifi-cctv-camera. The value
+      // was already captured in attribution, but nothing on the form showed it.
+      // Pre-fill the message (only if empty) so the visitor and the sales team
+      // both see which product the enquiry is about. The select fields are left
+      // alone: their option lists have no product values, and adding new
+      // values would change what the CRM receives.
+      const interest = (new URLSearchParams(window.location.search).get("interest") || "")
+        .replace(/[^a-z0-9-]/gi, "")
+        .slice(0, 60);
+      if (interest) {
+        const label = interest.replace(/-/g, " ").replace(/\bcctv\b/gi, "CCTV").replace(/\bwifi\b/gi, "WiFi").replace(/\b4g\b/gi, "4G");
+        setFormData((prev) => ({
+          ...prev,
+          interest,
+          message: prev.message || `I am interested in: ${label}`,
+        }));
+      }
     } catch (e) { /* ignore */ }
   }, []);
 
@@ -74,8 +92,14 @@ const ContactSection = () => {
       // ("9198765432"). Drop a leading 91 / 0 only when there are more than
       // 10 digits, then keep 10. Normal typing is unchanged.
       let digitsOnly = value.replace(/\D/g, "");
-      if (digitsOnly.length > 10) digitsOnly = digitsOnly.replace(/^(?:91|0)/, "");
-      digitsOnly = digitsOnly.slice(0, 10);
+      if (formData.countryCode === "+91") {
+        if (digitsOnly.length > 10) digitsOnly = digitsOnly.replace(/^(?:91|0)/, "");
+        digitsOnly = digitsOnly.slice(0, 10);
+      } else {
+        // WiFi audit (2026-12-12): international numbers are not always 10
+        // digits. Keep up to 14 national digits for non-India country codes.
+        digitsOnly = digitsOnly.replace(/^0+/, "").slice(0, 14);
+      }
       setFormData((prev) => ({
         ...prev,
         [name]: digitsOnly,
@@ -94,7 +118,8 @@ const ContactSection = () => {
     e.preventDefault();
 
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    const phoneRegex = /^\d{10}$/;
+    // +91 numbers must be 10 digits; other country codes allow 6–14 digits.
+    const phoneRegex = formData.countryCode === "+91" ? /^\d{10}$/ : /^\d{6,14}$/;
 
     if (
       !formData.name ||
@@ -129,7 +154,7 @@ const ContactSection = () => {
     if (!phoneRegex.test(formData.phone)) {
       toast({
         title: "Invalid Phone Number",
-        description: "Please enter a valid 10-digit phone number.",
+        description: formData.countryCode === "+91" ? "Please enter a valid 10-digit phone number." : "Please enter a valid phone number (6 to 14 digits, without the country code).",
         status: "error",
         duration: 5000,
         isClosable: true,
@@ -561,7 +586,7 @@ const ContactSection = () => {
                         type="tel"
                         value={formData.phone}
                         onChange={handleChange}
-                        maxLength={10}
+                        maxLength={formData.countryCode === "+91" ? 10 : 14}
                         bg="rgba(255,255,255,0.2)"
                         border="none"
                         // borderRadius="8px"

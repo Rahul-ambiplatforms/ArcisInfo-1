@@ -20,12 +20,17 @@ const seoPageData4G = {
     slug: "4g-cctv-camera",
     title: "4G SIM CCTV Camera India | BIS-ER Certified | ArcisAI",
     metaDescription:
-      "ArcisAI 4G SIM CCTV cameras — 3MP, on 4G, no broadband needed, two-way audio, human detection, IP66. BIS-ER R-72003735 certified, made in India. Dealers welcome.",
+      "ArcisAI 4G SIM CCTV cameras: 3MP, no broadband needed, two-way audio, human detection, IP66. BIS registration R-72003735, made in India. Dealers welcome.",
     keywords: [
       "4g cctv camera", "4g sim camera", "sim card cctv camera",
       "4g security camera india", "cctv camera without internet",
       "4g ptz camera", "outdoor 4g cctv camera", "BIS certified 4g camera",
       "made in india 4g cctv camera",
+    ],
+    // WiFi audit (2026-12-12, P1-04): link the sister WiFi hub and the comparison.
+    relatedPages: [
+      { href: "/compare/4g-cameras-vs-wifi-cameras", label: "Compare WiFi and 4G cameras" },
+      { href: "/wifi-cctv-camera", label: "WiFi CCTV cameras" },
     ],
     heroTitle: "4G SIM CCTV Cameras for Sites With No Broadband",
     heroSubtitle: "3MP cellular surveillance | BIS-ER R-72003735 | STQC-certified VMS",
@@ -70,7 +75,7 @@ const seoPageData4G = {
       {
         title: "Certification",
         content:
-          "Since 1 April 2026, CCTV sold in India must meet BIS Essential Requirements. ArcisAI 4G cameras carry BIS-ER registration R-72003735 under IS 13252 (part 1) / IEC 60950-1, and the Video Management System holds a separate STQC certification. These are two distinct certifications covering hardware and software. You can check any brand's certificate yourself with our free verifier rather than relying on a claim.",
+          "Since 1 April 2026, internet-connected (IP) CCTV cameras sold in India must meet the security Essential Requirements (ER-01:2024) and carry STQC test certification (MeitY Office Memorandum, 16 January 2026). ArcisAI 4G cameras carry BIS-ER registration R-72003735 under IS 13252 (part 1) / IEC 60950-1, and the Video Management System holds a separate STQC certification. These are two distinct certifications covering hardware and software. You can check any brand's certificate yourself with our free verifier rather than relying on a claim.",
         features: [
           "BIS-ER registration R-72003735 — verifiable on the BIS register",
           "IS 13252 (part 1) / IEC 60950-1 conformity",

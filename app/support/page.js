@@ -13,13 +13,13 @@ import { SITE, ORGANIZATION_ID, WEBSITE_ID } from '@/src/data/buildSeoPageSchema
 const CANONICAL = `${SITE}/support`;
 
 export const metadata = {
-  title: 'ArcisAI Support Center | Camera FAQs & Troubleshooting',
+  title: 'Support Center | Camera FAQs & Troubleshooting',
   description:
     'Browse all ArcisAI camera FAQs — troubleshoot offline cameras, video quality, recordings, cloud storage, network access, alerts, firmware updates, and more.',
   // SEO fix (2026-09-30, SEO-018): removed obsolete meta-keywords tag.
   alternates: { canonical: 'https://arcisai.io/support', languages: buildHreflang('https://arcisai.io/support') },
   openGraph: {
-    title: 'ArcisAI Support Center | Camera FAQs & Troubleshooting',
+    title: 'Support Center | Camera FAQs & Troubleshooting',
     description:
       'Search and browse FAQs for ArcisAI cameras and cloud VMS — pick a topic to open the related questions and answers.',
     url: 'https://arcisai.io/support',
@@ -27,7 +27,7 @@ export const metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'ArcisAI Support Center | Camera FAQs & Troubleshooting',
+    title: 'Support Center | Camera FAQs & Troubleshooting',
     description: 'Search and browse FAQs for ArcisAI cameras and cloud VMS — pick a topic to open the related questions and answers.',
     images: ['/og/faq.jpg'],
   },

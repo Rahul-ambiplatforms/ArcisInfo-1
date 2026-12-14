@@ -59,10 +59,15 @@ const seoPageDataWifi = {
       { href: "/documents", label: "Documents and user manuals" },
       { href: "/support", label: "Support" },
     ],
-    heroTitle: "WiFi CCTV Cameras, Made in India and BIS-ER Certified",
+    // WiFi audit (2026-12-12): buyer-first H1, product tag, 3-level breadcrumb.
+    heroTag: "WiFi Cameras",
+    ogImage: "/og/wifi-cctv-camera.jpg",
+    breadcrumbParents: [{ name: "Products", href: "/products" }],
+    breadcrumbName: "WiFi Cameras",
+    heroTitle: "WiFi CCTV Camera in India: 3MP Outdoor, BIS-ER Certified",
     heroSubtitle: "3MP wireless surveillance | BIS-ER R-72003735 | STQC-certified VMS",
     heroDescription:
-      "No cable runs, no trenching, no rewiring. ArcisAI WiFi cameras connect over your existing 2.4GHz network and reach places a wired camera cannot justify — rented premises, finished interiors, temporary sites and homes. They carry BIS-ER registration R-72003735, which is what makes a camera legal to sell in India, and they are manufactured in India rather than rebadged.",
+      "A WiFi CCTV camera sends video over your existing wireless network, so you skip the network cable but keep the camera. ArcisAI makes two 3MP outdoor WiFi models in India: the AD-90AIWFBDP pan-tilt camera and the taller AD-90AIWFBDP-PTZ. Both datasheets print BIS registration R-72003735. They suit finished shops, rented offices, homes and sites where running cable costs more than the camera. If your site has no reliable broadband, the 4G range is the better fit.",
     category: "product",
     sections: [
       {
@@ -76,15 +81,15 @@ const seoPageDataWifi = {
           "Two-way audio with built-in microphone and speaker",
           "Human detection and motion detection on the camera itself",
           "IR night vision up to 20 metres with intelligent fill light",
-          "IP66 weather rating and 4000V lightning protection for outdoor use",
+          "IP66 weather rating and 4000V lightning protection for outdoor use (AD-90AIWFBDP datasheet)",
           "microSD storage up to 128GB, plus cloud storage support",
-          "ONVIF support, so it works with third-party recorders and VMS",
+          "ONVIF support, so it works with third-party recorders and VMS (AD-90AIWFBDP datasheet)",
         ],
       },
       {
         title: "What BIS-ER certification actually means for you",
         content:
-          "Since 1 April 2026, CCTV sold in India must meet BIS Essential Requirements. This is not a marketing badge — it is the difference between equipment you can legally sell and install and equipment you cannot. ArcisAI WiFi cameras carry BIS-ER registration R-72003735 under IS 13252 (part 1) / IEC 60950-1, and the Video Management System is separately STQC-certified. Those are two distinct certifications covering hardware and software respectively, and it is worth knowing which any supplier actually holds. You can check any brand's certificate yourself using our free verifier rather than taking a claim on trust.",
+          "Since 1 April 2026, internet-connected (IP) CCTV cameras sold in India must meet the security Essential Requirements (ER-01:2024) and carry STQC test certification (MeitY Office Memorandum, 16 January 2026). Ask any supplier for a checkable BIS registration number and, for IP cameras, the STQC test certificate. Both ArcisAI WiFi datasheets print BIS registration R-72003735 under IS 13252 (part 1) / IEC 60950-1, and the Video Management System is separately STQC-certified. Those are two distinct certifications covering hardware and software respectively, and it is worth knowing which any supplier actually holds. You can check any brand's certificate yourself using our free verifier rather than taking a claim on trust.",
         features: [
           "BIS-ER registration R-72003735 — verifiable on the BIS register",
           "IS 13252 (part 1) / IEC 60950-1 conformity",
@@ -100,22 +105,36 @@ const seoPageDataWifi = {
         features: [
           "AD-90AIWFBDP — outdoor WiFi PT, 3MP, IR to 20M, microSD to 128GB",
           "AD-90AIWFBDP-PTZ — WiFi PTZ, IEEE 802.11b/g/n, cloud plus microSD to 256GB",
-          "AD-90AIWFBDP datasheet: two-way audio, human detection, ONVIF, IP66, 4000V lightning protection; confirm the same for the AD-90AIWFBDP-PTZ with our team",
+          "AD-90AIWFBDP datasheet lists two-way audio, human detection, ONVIF, IP66 and 4000V lightning protection. The AD-90AIWFBDP-PTZ datasheet lists audio input and output but not ONVIF, human detection or an IP rating, so we do not claim those for that model",
           "4G and PoE variants available where WiFi is not the right fit",
         ],
       },
       {
         title: "AD-90AIWFBDP vs AD-90AIWFBDP-PTZ: how the two models compare",
         content:
-          "Both models share a 3MP sensor, a 4mm fixed lens, a 2304x1296 main stream and 2.4GHz WiFi. ONVIF support and the IP66 rating are stated on the AD-90AIWFBDP datasheet; confirm them for the AD-90AIWFBDP-PTZ with our team. The practical differences are storage, night lighting and physical size, set out below from the published datasheets.",
+          "Both models share a 1/3 inch 3MP sensor, a 4mm fixed lens, a 2304x1296 main stream, up to 15fps and 2.4GHz WiFi with a wired Ethernet port. The differences are storage, night lighting, outdoor protection and size. Every value below is copied from the two published datasheets; \"Not listed\" means the datasheet does not state it, so we do not claim it.",
+        table: {
+          caption: "AD-90AIWFBDP vs AD-90AIWFBDP-PTZ – specifications from the published datasheets",
+          headers: ["Specification", "AD-90AIWFBDP", "AD-90AIWFBDP-PTZ"],
+          rows: [
+            ["Resolution", "3MP, 2304 x 1296 main stream", "2304 x 1296 main stream"],
+            ["Sensor and lens", "1/3 inch CMOS, 4mm fixed", "1/3 inch CMOS, 4mm fixed"],
+            ["Frame rate", "Up to 15fps", "Up to 15fps"],
+            ["Wireless and wired", "2.4GHz WiFi, 10/100M Ethernet", "2.4GHz IEEE 802.11b/g/n, 10/100M Ethernet"],
+            ["Night vision", "IR up to 20m, intelligent fill light", "6 IR LEDs + white light; IR 20-30m, white light 15-20m"],
+            ["Audio", "Built-in microphone and speaker", "Audio input and output"],
+            ["Human detection", "Yes", "Not listed"],
+            ["ONVIF", "Supported", "Not listed"],
+            ["Storage", "microSD up to 128GB", "Cloud storage + microSD (TF) up to 256GB"],
+            ["Power", "DC12V, 1A", "DC12V, up to 15W"],
+            ["Operating conditions", "Up to 50°C", "-20°C to 50°C, humidity below 80%"],
+            ["Protection", "IP66, 4000V lightning protection", "Not listed"],
+            ["Size and weight", "165 x 191.5 x 132.8 mm", "150 x 162 x 315 mm, 850g"],
+            ["BIS registration", "R-72003735", "R-72003735"],
+          ],
+        },
         features: [
-          "Storage: AD-90AIWFBDP takes microSD up to 128GB; AD-90AIWFBDP-PTZ supports cloud storage and microSD up to 256GB",
-          "Night vision: AD-90AIWFBDP has IR up to 20 metres with intelligent fill light; AD-90AIWFBDP-PTZ has six infrared LEDs plus white light, 20 to 30 metres infrared and 15 to 20 metres white light",
-          "Wireless: AD-90AIWFBDP is 2.4GHz WiFi; AD-90AIWFBDP-PTZ is 2.4GHz IEEE 802.11b/g/n",
-          "Operating range: AD-90AIWFBDP up to 50 degrees Celsius; AD-90AIWFBDP-PTZ from minus 20 to 50 degrees Celsius",
-          "Power: AD-90AIWFBDP runs on DC12V 1A; AD-90AIWFBDP-PTZ runs on DC12V at up to 15W",
-          "Size: AD-90AIWFBDP is 165 x 191.5 x 132.8 mm; AD-90AIWFBDP-PTZ is 150 x 162 x 315 mm and weighs 850g",
-          "Datasheets: arcisai.io/pdfs/AD-90AIWFBDP.pdf for the first model; the PTZ datasheet is available from our team",
+          "Datasheets: AD-90AIWFBDP at arcisai.io/pdfs/AD-90AIWFBDP.pdf and AD-90AIWFBDP-PTZ at arcisai.io/pdfs/AD-90AIWFBDP- PTZ.pdf",
         ],
       },
       {
@@ -133,8 +152,8 @@ const seoPageDataWifi = {
     ],
     faqs: [
       {
-        q: "Are ArcisAI WiFi CCTV cameras certified to sell in India?",
-        a: "Yes. The cameras carry BIS-ER registration R-72003735 under IS 13252 (part 1) / IEC 60950-1, which is the requirement for CCTV sold in India since 1 April 2026. The Video Management System holds a separate STQC certification. Hardware and software certifications are distinct, and you can verify any brand's certificate using our free verifier tool.",
+        q: "Are ArcisAI WiFi CCTV cameras BIS registered?",
+        a: "Yes. Both WiFi datasheets print BIS registration R-72003735 under IS 13252 (part 1) / IEC 60950-1. The Video Management System holds a separate STQC certification. Hardware and software certifications are distinct, and you can verify any brand's certificate using our free verifier tool.",
       },
       {
         q: "Does the WiFi camera work on 5GHz networks?",
@@ -146,11 +165,11 @@ const seoPageDataWifi = {
       },
       {
         q: "Can I use these outdoors?",
-        a: "Yes, the AD-90AIWFBDP is IP66 rated with 4000V lightning protection and operates up to 50 degrees Celsius. The AD-90AIWFBDP-PTZ datasheet lists minus 20 to 50 degrees Celsius but does not state an ingress rating, so confirm that with our team. The S-Series WiFi dome, bullet and PTZ datasheets also list IP66.",
+        a: "Yes, the AD-90AIWFBDP is IP66 rated with 4000V lightning protection and operates up to 50 degrees Celsius. The AD-90AIWFBDP-PTZ datasheet lists minus 20 to 50 degrees Celsius but does not state an ingress rating, so we do not claim one for that model. The S-Series WiFi dome, bullet and PTZ datasheets also list IP66.",
       },
       {
         q: "How much storage do they support?",
-        a: "The AD-90AIWFBDP supports microSD up to 128GB. The PTZ model supports microSD up to 256GB and cloud storage. Both can also stream to a third-party recorder over ONVIF.",
+        a: "The AD-90AIWFBDP supports microSD up to 128GB and its datasheet lists ONVIF, so it can stream to a third-party recorder. The PTZ model supports microSD up to 256GB and cloud storage; its datasheet does not list ONVIF.",
       },
       {
         q: "Should I choose WiFi or 4G?",
@@ -162,7 +181,7 @@ const seoPageDataWifi = {
       },
       {
         q: "What is the difference between the AD-90AIWFBDP and the AD-90AIWFBDP-PTZ?",
-        a: "Both are 3MP, 2.4GHz WiFi cameras with two-way audio. The AD-90AIWFBDP takes microSD up to 128GB, has IR night vision up to 20 metres, and its datasheet lists IP66 and ONVIF. The AD-90AIWFBDP-PTZ supports cloud storage and microSD up to 256GB, and adds white light alongside infrared for night coverage.",
+        a: "Both are 3MP, 2.4GHz WiFi cameras with audio in and out. The AD-90AIWFBDP takes microSD up to 128GB, has IR night vision up to 20 metres, and its datasheet lists IP66 and ONVIF. The AD-90AIWFBDP-PTZ supports cloud storage and microSD up to 256GB, and adds white light alongside infrared for night coverage.",
       },
       {
         q: "Do I need internet for the camera to work?",
@@ -237,8 +256,8 @@ const seoPageDataWifi = {
         a: "Ahmedabad is our head office city. Contact the team with your location and requirement to confirm site survey and installation options for your site.",
       },
       {
-        q: "Are these cameras legal to sell and install in Gujarat?",
-        a: "Yes. They carry BIS-ER registration R-72003735, which is the national requirement for CCTV sold in India since 1 April 2026, and the Video Management System is separately STQC-certified.",
+        q: "Are these cameras BIS registered?",
+        a: "Yes. The ArcisAI WiFi datasheets print BIS registration R-72003735, and the Video Management System is separately STQC-certified. Since 1 April 2026, internet-connected (IP) CCTV cameras sold in India must meet the security Essential Requirements (ER-01:2024) and carry STQC test certification (MeitY Office Memorandum, 16 January 2026).",
       },
       {
         q: "I run a CCTV business in Ahmedabad. Can I become a dealer?",
@@ -268,9 +287,9 @@ const seoPageDataWifi = {
 
   "wifi-cctv-camera-mumbai": {
     slug: "wifi-cctv-camera-mumbai",
-    title: "WiFi CCTV Camera in Mumbai | BIS-ER Certified Wireless | ArcisAI",
+    title: "WiFi CCTV Camera in Mumbai | BIS-ER Certified | ArcisAI",
     metaDescription:
-      "WiFi CCTV cameras in Mumbai from ArcisAI — 3MP wireless, IP66, BIS-ER R-72003735 certified, made in India. For rented and compact premises. Dealer enquiries welcome.",
+      "WiFi CCTV cameras in Mumbai from ArcisAI: 3MP wireless, IP66, BIS registration R-72003735, made in India. For rented and compact premises. Dealers welcome.",
     keywords: [
       "wifi cctv camera Mumbai", "wireless cctv camera Mumbai",
       "wifi security camera Mumbai", "cctv dealer Mumbai",
@@ -345,7 +364,7 @@ const seoPageDataWifi = {
 
   "wifi-cctv-camera-pune": {
     slug: "wifi-cctv-camera-pune",
-    title: "WiFi CCTV Camera in Pune | BIS-ER Certified Wireless | ArcisAI",
+    title: "WiFi CCTV Camera in Pune | BIS-ER Certified | ArcisAI",
     metaDescription:
       "WiFi CCTV cameras in Pune from ArcisAI — 3MP wireless, IP66, BIS-ER R-72003735 certified. For offices, societies and rented premises. Dealer enquiries welcome.",
     keywords: [
@@ -422,9 +441,9 @@ const seoPageDataWifi = {
 
   "wifi-cctv-camera-surat": {
     slug: "wifi-cctv-camera-surat",
-    title: "WiFi CCTV Camera in Surat | BIS-ER Certified Wireless | ArcisAI",
+    title: "WiFi CCTV Camera in Surat | BIS-ER Certified | ArcisAI",
     metaDescription:
-      "WiFi CCTV cameras in Surat from ArcisAI — 3MP wireless, IP66, BIS-ER R-72003735 certified, made in India. For textile markets, showrooms, offices. Dealers welcome.",
+      "WiFi CCTV cameras in Surat from ArcisAI: 3MP wireless, IP66, BIS registration R-72003735, made in India. For textile markets, showrooms and offices.",
     keywords: [
       "wifi cctv camera Surat", "wireless cctv camera Surat",
       "wifi security camera Surat", "cctv dealer Surat",
@@ -924,7 +943,10 @@ const seoPageDataWifi = {
   // ── MODEL PAGES (served at /products/<model>; see app/products/[productSlug]) ──
   "ad-90aiwfbdp": {
     slug: "ad-90aiwfbdp",
+    ogImage: "/og/ad-90aiwfbdp.jpg",
     category: "products",
+    breadcrumbParents: [{ name: "Products", href: "/products" }, { name: "WiFi Cameras", href: "/wifi-cctv-camera" }],
+    breadcrumbName: "AD-90AIWFBDP",
     model: "AD-90AIWFBDP",
     productName: "ArcisAI AD-90AIWFBDP Outdoor WiFi PT Camera",
     showSectionContent: true,
@@ -1044,11 +1066,14 @@ const seoPageDataWifi = {
 
   "ad-90aiwfbdp-ptz": {
     slug: "ad-90aiwfbdp-ptz",
+    ogImage: "/og/ad-90aiwfbdp-ptz.jpg",
     category: "products",
+    breadcrumbParents: [{ name: "Products", href: "/products" }, { name: "WiFi Cameras", href: "/wifi-cctv-camera" }],
+    breadcrumbName: "AD-90AIWFBDP-PTZ",
     model: "AD-90AIWFBDP-PTZ",
     productName: "ArcisAI AD-90AIWFBDP-PTZ WiFi Camera",
     showSectionContent: true,
-    title: "AD-90AIWFBDP-PTZ WiFi Camera | 3MP, Cloud and microSD | ArcisAI",
+    title: "AD-90AIWFBDP-PTZ WiFi PTZ Camera | Cloud + microSD | ArcisAI",
     metaDescription:
       "AD-90AIWFBDP-PTZ: ArcisAI 3MP WiFi camera with 2.4GHz WiFi, cloud storage, microSD up to 256GB, infrared plus white light and two-way audio. Datasheet specs.",
     keywords: [
@@ -1091,11 +1116,10 @@ const seoPageDataWifi = {
       {
         title: "Size and what the datasheet does not state",
         content:
-          "Dimensions are 150 x 162 x 315 mm and weight is 850g. This datasheet does not state an ingress protection rating, ONVIF support or on-camera detection features, and it prints the model number as AD-90AIWFBDP. Please ask the ArcisAI team to confirm these points for the PTZ model before you order.",
+          "Dimensions are 150 x 162 x 315 mm and weight is 850g. This datasheet does not state an ingress protection rating, ONVIF support or on-camera detection features, so we do not claim them for this model. The datasheet header prints the model number as AD-90AIWFBDP.",
         features: [
           "Dimensions: 150 x 162 x 315 mm; weight 850g",
           "Not stated on this datasheet: IP rating, ONVIF, detection features",
-          "Confirm the exact model code and these points with the team",
         ],
       },
       {
@@ -1128,7 +1152,7 @@ const seoPageDataWifi = {
       },
       {
         q: "Does the datasheet state an IP rating or ONVIF support?",
-        a: "No. This datasheet does not state either, so please ask the ArcisAI team to confirm them for this model.",
+        a: "No. This datasheet does not state either, so we do not claim them for this model. If you need ONVIF or an IP-rated outdoor unit, the AD-90AIWFBDP datasheet lists both.",
       },
       {
         q: "Is the AD-90AIWFBDP-PTZ BIS-ER certified?",
@@ -1172,7 +1196,7 @@ const seoPageDataWifi = {
     slug: "wifi-cctv-camera-buying-guide",
     title: "WiFi CCTV Camera Buying Guide 2026 | WiFi vs Wired | ArcisAI",
     metaDescription:
-      "How to choose a WiFi CCTV camera in India: WiFi vs PoE vs 4G, range, bandwidth, storage, indoor/outdoor choice, AI detection and a BIS-ER certification checklist.",
+      "How to choose a WiFi CCTV camera in India: WiFi vs PoE vs 4G, range, bandwidth, storage, indoor or outdoor use, AI detection and certification checks.",
     keywords: [
       "wifi cctv camera buying guide", "wifi vs poe cctv", "wifi vs wired cctv camera",
       "wifi vs 4g cctv camera", "how to choose wifi cctv camera",
@@ -1230,9 +1254,9 @@ const seoPageDataWifi = {
       {
         title: "Certification checklist before you buy",
         content:
-          "Since 1 April 2026, CCTV sold in India must meet BIS Essential Requirements (BIS-ER) — this is a legal registration, not an optional badge, and it is worth confirming before purchase rather than after. A camera's BIS-ER registration number can be checked independently on the BIS register; do not accept a supplier's claim without a checkable number. Separately, if the product includes a Video Management System (VMS) or app, ask whether that software itself carries a distinct certification (such as STQC) — hardware and software certifications are not the same thing, and a certified camera does not automatically mean the software behind it has been evaluated.",
+          "Since 1 April 2026, internet-connected (IP) CCTV cameras sold in India must meet the security Essential Requirements (ER-01:2024) and carry STQC test certification (MeitY Office Memorandum, 16 January 2026). Check certification before purchase rather than after. A camera's BIS-ER registration number can be checked independently on the BIS register; do not accept a supplier's claim without a checkable number. Separately, if the product includes a Video Management System (VMS) or app, ask whether that software itself carries a distinct certification (such as STQC) — hardware and software certifications are not the same thing, and a certified camera does not automatically mean the software behind it has been evaluated.",
         features: [
-          "BIS-ER registration is a legal requirement for CCTV sold in India since 1 April 2026",
+          "From 1 April 2026, IP CCTV cameras sold in India need ER-01:2024 compliance and STQC test certification",
           "Verify the registration number on the BIS register — don't accept a claim on trust",
           "Ask whether the VMS/app software carries its own separate certification",
           "Use a free certificate verifier tool where the supplier offers one",
@@ -1254,7 +1278,7 @@ const seoPageDataWifi = {
       },
       {
         q: "What does BIS-ER certification actually guarantee?",
-        a: "It confirms the camera has been registered against India's Essential Requirements for electronic products — a legal requirement for CCTV sold in India since 1 April 2026. It does not by itself certify the software (VMS/app) behind the camera, which is typically a separate certification such as STQC. Always verify the registration number independently rather than accepting a supplier's claim.",
+        a: "A BIS registration number shows the camera is registered with the Bureau of Indian Standards against the standard printed with it. Since 1 April 2026, internet-connected (IP) CCTV cameras sold in India must meet the security Essential Requirements (ER-01:2024) and carry STQC test certification (MeitY Office Memorandum, 16 January 2026). A camera certification does not by itself certify the software (VMS/app) behind the camera, which is typically a separate certification such as STQC. Always verify the registration number independently rather than accepting a supplier's claim.",
       },
       {
         q: "Does ArcisAI sell WiFi, PoE and 4G cameras?",

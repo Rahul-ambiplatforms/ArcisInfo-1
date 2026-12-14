@@ -86,7 +86,7 @@ const seoPageDataTier2Cities = {
   // ── BHAVNAGAR — Alang ship-recycling, diamond polishing, Bhavnagar Port ──
   "cctv-cameras-bhavnagar": {
     slug: "cctv-cameras-bhavnagar",
-    title: "AI CCTV Cameras in Bhavnagar | Alang & Port Security | ArcisAI",
+    title: "AI CCTV in Bhavnagar | Alang & Port Security | ArcisAI",
     metaDescription: "ArcisAI AI CCTV for Bhavnagar — Alang ship-recycling yard, Bhavnagar Port, diamond polishing. BIS-ER R-72003735, STQC VMS, IP67, 4G. Free site survey.",
     keywords: [
       "CCTV camera Bhavnagar", "AI CCTV Alang shipyard", "security camera Bhavnagar port",
@@ -165,7 +165,7 @@ const seoPageDataTier2Cities = {
   "cctv-cameras-junagadh": {
     slug: "cctv-cameras-junagadh",
     title: "AI CCTV Cameras in Junagadh | BIS-ER Certified | ArcisAI",
-    metaDescription: "ArcisAI AI CCTV for Junagadh — agri markets, Gir wildlife tourism, education institutions. BIS-ER R-72003735, STQC VMS, edge AI. Fast Gujarat support. Free survey.",
+    metaDescription: "ArcisAI AI CCTV for Junagadh: agri markets, Gir wildlife tourism and education. BIS-ER R-72003735, STQC VMS, edge AI and Gujarat support. Free survey.",
     keywords: [
       "CCTV camera Junagadh", "AI CCTV Junagadh", "security camera Junagadh agriculture",
       "CCTV Gir tourism Junagadh", "CCTV university Junagadh", "BIS certified CCTV Junagadh",
@@ -306,7 +306,7 @@ const seoPageDataTier2Cities = {
       },
       {
         q: "Is ArcisAI BIS-ER certified — and why does it matter for Anand?",
-        a: "Yes. BIS-ER registration R-72003735 under ER01:2024 is mandatory for all CCTV cameras sold in India since April 2026. This is especially relevant for government colleges, NDDB, and state-procurement projects in Anand."
+        a: "Yes. Since 1 April 2026, internet-connected (IP) CCTV cameras sold in India must meet the security Essential Requirements (ER-01:2024) and carry STQC test certification (MeitY Office Memorandum, 16 January 2026). ArcisAI cameras carry BIS registration R-72003735 and the Cloud VMS is STQC certified. This is especially relevant for government colleges, NDDB, and state-procurement projects in Anand."
       }
     ],
     cta: {
@@ -320,7 +320,7 @@ const seoPageDataTier2Cities = {
   // ── MEHSANA — ONGC oil & gas, Dudhsagar dairy, GIDC industrial ──
   "cctv-cameras-mehsana": {
     slug: "cctv-cameras-mehsana",
-    title: "AI CCTV Cameras in Mehsana | Oil, Gas & Dairy Industry | ArcisAI",
+    title: "AI CCTV in Mehsana | Oil, Gas & Dairy Industry | ArcisAI",
     metaDescription: "ArcisAI AI CCTV for Mehsana — ONGC oil fields, Dudhsagar dairy, GIDC estates. BIS-ER R-72003735, STQC VMS, 4G edge AI, Made in India. Fast Gujarat support.",
     keywords: [
       "CCTV camera Mehsana", "AI CCTV Mehsana", "security camera ONGC Mehsana",
@@ -482,8 +482,8 @@ const seoPageDataTier2Cities = {
   // ── NAVI MUMBAI — corporate parks, data centres, JNPT, planned residential ──
   "cctv-cameras-navi-mumbai": {
     slug: "cctv-cameras-navi-mumbai",
-    title: "AI CCTV Cameras in Navi Mumbai | JNPT & Data Centres | ArcisAI",
-    metaDescription: "ArcisAI AI CCTV for Navi Mumbai — JNPT port, Belapur/Vashi corporate parks, data centres, residential sectors. BIS-ER R-72003735, STQC VMS, ArcisGPT. Free survey.",
+    title: "AI CCTV in Navi Mumbai | JNPT & Data Centres | ArcisAI",
+    metaDescription: "ArcisAI AI CCTV for Navi Mumbai: JNPT port, Belapur and Vashi corporate parks, data centres and residential sectors. BIS-ER R-72003735, STQC VMS. Free survey.",
     keywords: [
       "CCTV camera Navi Mumbai", "AI CCTV Navi Mumbai", "security camera JNPT Navi Mumbai",
       "CCTV corporate park Belapur Vashi", "data centre surveillance Navi Mumbai",
@@ -639,8 +639,8 @@ const seoPageDataTier2Cities = {
   // ── SOLAPUR — textiles, APMC agri markets, border commerce ──
   "cctv-cameras-solapur": {
     slug: "cctv-cameras-solapur",
-    title: "AI CCTV Cameras in Solapur | Textile & APMC Security | ArcisAI",
-    metaDescription: "ArcisAI AI CCTV for Solapur — textile mills, APMC agri markets, city commerce. BIS-ER R-72003735, STQC VMS, edge AI, 4G. Fast Maharashtra deployment. Free survey.",
+    title: "AI CCTV in Solapur | Textile & APMC Security | ArcisAI",
+    metaDescription: "ArcisAI AI CCTV for Solapur: textile mills, APMC agri markets and city commerce. BIS-ER R-72003735, STQC VMS, edge AI and 4G options. Free survey.",
     keywords: [
       "CCTV camera Solapur", "AI CCTV Solapur", "security camera textile mill Solapur",
       "CCTV APMC market Solapur", "surveillance Solapur industrial",
@@ -718,7 +718,7 @@ const seoPageDataTier2Cities = {
   // ── KOLHAPUR — foundry & engineering, sugar industry, agri, heritage tourism ──
   "cctv-cameras-kolhapur": {
     slug: "cctv-cameras-kolhapur",
-    title: "AI CCTV Cameras in Kolhapur | Foundry & Sugar Industry | ArcisAI",
+    title: "AI CCTV in Kolhapur | Foundry & Sugar Industry | ArcisAI",
     metaDescription: "ArcisAI AI CCTV for Kolhapur — foundry MIDC, sugar mills, APMC markets, Mahalaxmi tourism. BIS-ER R-72003735, STQC VMS, IP67. Fast Maharashtra deployment.",
     keywords: [
       "CCTV camera Kolhapur", "AI CCTV Kolhapur", "security camera foundry Kolhapur",
@@ -797,7 +797,7 @@ const seoPageDataTier2Cities = {
   // ── AMRAVATI — PM MITRA textile park, cotton agri belt, education ──
   "cctv-cameras-amravati": {
     slug: "cctv-cameras-amravati",
-    title: "AI CCTV Cameras in Amravati | PM MITRA Textile Park | ArcisAI",
+    title: "AI CCTV in Amravati | PM MITRA Textile Park | ArcisAI",
     metaDescription: "ArcisAI AI CCTV for Amravati — PM MITRA textile park, Vidarbha cotton belt, Amravati University. BIS-ER R-72003735, STQC VMS, 4G edge AI. Fast MH deployment.",
     keywords: [
       "CCTV camera Amravati Maharashtra", "AI CCTV Amravati", "security camera PM MITRA Amravati",
@@ -875,7 +875,7 @@ const seoPageDataTier2Cities = {
   // ── NANDED — agriculture, Hazur Sahib pilgrimage, education ──
   "cctv-cameras-nanded": {
     slug: "cctv-cameras-nanded",
-    title: "AI CCTV Cameras in Nanded | Hazur Sahib & Agri Security | ArcisAI",
+    title: "AI CCTV in Nanded | Hazur Sahib & Agri Security | ArcisAI",
     metaDescription: "ArcisAI AI CCTV for Nanded — Hazur Sahib Gurudwara, APMC agri markets, SRTMU campus. BIS-ER R-72003735, STQC VMS, crowd AI, 4G cameras. Fast MH deployment.",
     keywords: [
       "CCTV camera Nanded", "AI CCTV Nanded", "security camera Hazur Sahib Nanded",

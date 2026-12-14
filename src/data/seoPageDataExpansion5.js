@@ -51,7 +51,7 @@ const seoPageDataExpansion5 = {
 
   "arcisai-bridge-device-abd-upgrade-cctv": {
     "slug": "arcisai-bridge-device-abd-upgrade-cctv",
-    "title": "ArcisAI Bridge Device (ABD) | Upgrade Existing CCTV to Cloud AI",
+    "title": "ArcisAI Bridge Device (ABD) | Upgrade Old CCTV to AI",
     "metaDescription": "Upgrade your existing CCTV cameras to cloud AI surveillance without replacing a single camera.",
     "keywords": ["upgrade existing CCTV cloud", "CCTV bridge device India", "add AI to old cameras", "cloud adapter IP camera", "modernize CCTV without replacing", "ONVIF cloud VMS", "upgrade analog CCTV digital", "retrofit surveillance AI"],
     "heroTitle": "Upgrade Your Entire CCTV System — Without Changing a Single Camera",
@@ -376,7 +376,7 @@ const seoPageDataExpansion5 = {
 
   "ai-surveillance-retail-footfall-analytics": {
     "slug": "ai-surveillance-retail-footfall-analytics",
-    "title": "AI Retail Surveillance | Footfall & Theft Analytics | ArcisAI",
+    "title": "AI Retail Surveillance | Footfall & Theft Alerts | ArcisAI",
     "metaDescription": "ArcisAI retail surveillance — footfall counting, heat map analytics, shrinkage detection, and customer behavior insights.",
     "keywords": ["retail AI surveillance", "footfall analytics camera", "retail CCTV analytics", "shoplifting detection AI", "customer traffic counter", "retail heat map camera", "store analytics CCTV India"],
     "heroTitle": "Turn Your Retail Security Cameras into Business Intelligence",

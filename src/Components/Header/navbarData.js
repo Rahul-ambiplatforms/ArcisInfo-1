@@ -75,6 +75,30 @@ export const dropdownData = {
           },
         ],
       },
+      // WiFi audit (2026-12-12, P1-02): the WiFi range had no entry in the main
+      // menu, so /wifi-cctv-camera and both WiFi models were unreachable from
+      // navigation. Same group shape as S-Series / Eco Series above.
+      {
+        group: "WiFi Cameras",
+        groupLink: "/wifi-cctv-camera",
+        items: [
+          {
+            label: "Outdoor WiFi PT Camera",
+            link: "/products/ad-90aiwfbdp",
+            icon: "camera",
+          },
+          {
+            label: "WiFi PTZ Camera",
+            link: "/products/ad-90aiwfbdp-ptz",
+            icon: "video",
+          },
+          {
+            label: "WiFi Buying Guide",
+            link: "/resources/wifi-cctv-camera-buying-guide",
+            icon: "eye",
+          },
+        ],
+      },
       {
         label: "Arcis Bridge Device",
         link: "/arcis-bridge-device",

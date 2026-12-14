@@ -327,7 +327,7 @@ const seoPageDataExpansion4 = {
 
   "ai-vs-traditional-cctv": {
     "slug": "/ai-vs-traditional-cctv",
-    "title": "AI CCTV vs Traditional Cameras — Why AI Wins in 2026 | ArcisAI",
+    "title": "AI CCTV vs Traditional Cameras: 2026 Comparison | ArcisAI",
     "metaDescription": "AI CCTV cameras vs traditional CCTV — comprehensive comparison. Smart detection, real-time alerts, natural language search.",
     "keywords": ["AI CCTV vs traditional", "smart CCTV camera benefits", "AI surveillance advantages", "upgrade CCTV to AI", "intelligent video analytics"],
     "heroTitle": "AI CCTV vs Traditional Cameras — The Smart Upgrade",
@@ -442,6 +442,10 @@ const seoPageDataExpansion4 = {
     "heroSubtitle": "Non-Chinese SoC | Made in India | Retail Analytics",
     "heroDescription": "Transform your retail surveillance from passive recording to active intelligence. ArcisAI AI cameras detect theft, count foot traffic, and generate heat maps for store optimization.",
     "category": "industry",
+    "relatedPages": [
+      {"href": "/wifi-cctv-camera", "label": "Wireless (WiFi) CCTV cameras for shops"},
+      {"href": "/4g-cctv-camera", "label": "4G CCTV cameras for sites without broadband"}
+    ],
     "sections": [
       {
         "title": "Smart Retail Surveillance",
@@ -452,7 +456,7 @@ const seoPageDataExpansion4 = {
       {
         "title": "Multi-Store Retail Dashboard",
         "content": "Retail chains and franchise operators can monitor all stores from a single ArcisAI cloud VMS dashboard. Compare foot traffic across locations, identify shrinkage patterns, and deploy consistent security policies. Non-Chinese SoC ensures customer video data from all your stores stays completely sovereign.",
-        "stats": [{"value": "Multi-store", "label": "Unified View"}, {"value": "Non-Chinese", "label": "Data Sovereign"}, {"value": "ROI", "label": "6 Month Payback"}],
+        "stats": [{"value": "Multi-store", "label": "Unified View"}, {"value": "Non-Chinese", "label": "Data Sovereign"}, {"value": "Alerts", "label": "Real-time"}],
         "features": ["Chain-wide unified dashboard", "Store comparison analytics", "Peak hour staffing insights", "POS integration for transaction matching"]
       }
     ],

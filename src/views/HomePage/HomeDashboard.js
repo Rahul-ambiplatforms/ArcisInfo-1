@@ -1,5 +1,6 @@
 'use client';
 import React from "react";
+import NextLink from "next/link";
 import dynamic from "next/dynamic";
 import { Box, Heading, Text } from "@chakra-ui/react";
 import HeroSectionCarousel from "../../Components/HeroSectionCarousel";
@@ -166,7 +167,10 @@ const HomeDashboard = () => {
               lineHeight="1.85"
               mb="16px"
             >
-              The ArcisAI Eco Series is the brand&apos;s flagship Made-in-India BIS/ER certified CCTV camera line, available in Dome, Bullet, PTZ, and BabyPTZ models and WiFi, PoE, 4G, and 5G connectivity. Built for GeM procurement, PSU tenders, Make-in-India compliance, as well as retail, commercial, and industrial deployments, it integrates natively with the STQC certified ArcisAI VMS WebApp and mobile app to deliver a fully certified, end-to-end Indian surveillance system.
+              The ArcisAI Eco Series is the brand&apos;s flagship Made-in-India BIS/ER certified CCTV camera line, available in Dome, Bullet, PTZ, and BabyPTZ models, with{" "}
+              {/* WiFi audit (2026-12-12, P1-04): contextual links to the WiFi and 4G hubs */}
+              <Text as={NextLink} href="/wifi-cctv-camera" textDecoration="underline">WiFi CCTV cameras</Text>, PoE,{" "}
+              <Text as={NextLink} href="/4g-cctv-camera" textDecoration="underline">4G</Text> and 5G connectivity. Built for GeM procurement, PSU tenders, Make-in-India compliance, as well as retail, commercial, and industrial deployments, it integrates natively with the STQC certified ArcisAI VMS WebApp and mobile app to deliver a fully certified, end-to-end Indian surveillance system.
             </Text>
             <Text
               as="p"

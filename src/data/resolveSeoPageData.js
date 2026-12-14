@@ -17,6 +17,7 @@ import seoPageDataMaharashtraCities from './seoPageDataMaharashtraCities';
 import seoPageDataTier2Cities from './seoPageDataTier2Cities';
 import seoPageDataWifi from './seoPageDataWifi';
 import seoPageData4G from './seoPageData4G';
+import seoPageDataProjects from './seoPageDataProjects';
 import { humanizeSlug } from './buildSeoPageSchemas';
 import seoMergeRedirects from './seoMergeRedirects.json';
 
@@ -102,7 +103,7 @@ const allSeoData = {
   ...seoPageDataComplianceKeyed, ...seoPageDataExpansion2, ...seoPageDataGeoIntl,
   ...seoPageDataExpansion3, ...seoPageDataExpansion4, ...seoPageDataExpansion5,
   ...seoPageDataGujaratCities, ...seoPageDataMaharashtraCities, ...seoPageDataTier2Cities,
-  ...seoPageDataWifi, ...seoPageData4G,
+  ...seoPageDataWifi, ...seoPageData4G, ...seoPageDataProjects,
 };
 
 // ARC-011 (2026-11-16): landing pages merged into a stronger page on the same

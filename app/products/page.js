@@ -2,7 +2,7 @@ import Products from '@/src/views/Products/Products';
 import { buildHreflang } from '@/src/data/hreflang';
 
 const SITE_URL = 'https://arcisai.io';
-const TITLE = 'CCTV Camera Products India | AI CCTV, NVR, VMS & More | ArcisAI';
+const TITLE = 'CCTV Camera Products India | AI CCTV, NVR, VMS | ArcisAI';
 const DESCRIPTION =
   'ArcisAI products: S-Series and Eco-Series AI CCTV cameras, Bridge Device, NVR, Cloud VMS and ArcisGPT. BIS-ER certified cameras, Made in India.';
 
@@ -31,6 +31,25 @@ export const metadata = {
 };
 
 const PRODUCTS = [
+  // WiFi audit (2026-12-12, P1-01): the WiFi range had no link from this hub.
+  {
+    name: 'WiFi CCTV Cameras',
+    description: '3MP outdoor WiFi pan-tilt and PTZ cameras on 2.4GHz WiFi, with microSD and cloud storage options. BIS registration R-72003735.',
+    href: '/wifi-cctv-camera',
+    image: '/og/wifi-cctv-camera.jpg',
+  },
+  {
+    name: 'AD-90AIWFBDP Outdoor WiFi PT Camera',
+    description: '3MP, 2.4GHz WiFi, two-way audio, human detection, IP66, microSD up to 128GB.',
+    href: '/products/ad-90aiwfbdp',
+    image: '/images/products/ad-90aiwfbdp.webp',
+  },
+  {
+    name: 'AD-90AIWFBDP-PTZ WiFi Camera',
+    description: '2304 x 1296, 2.4GHz WiFi, infrared and white-light night vision, cloud and microSD up to 256GB.',
+    href: '/products/ad-90aiwfbdp-ptz',
+    image: '/images/products/ad-90aiwfbdp-ptz.webp',
+  },
   {
     name: 'S-Series Premium AI CCTV Cameras',
     description: 'Premium PTZ, Dome, and Bullet AI cameras with 4G, WiFi, and PoE options. STQC certified.',
