@@ -519,6 +519,10 @@ const ORPHAN_CROSS_LINK_KEYS = [
   'best-ai-cctv-camera-india',
   'ai-surveillance-retail-footfall-analytics',
   '4g-cctv-camera',
+  // Enterprise/Project hub (added 2026-12-14): join the orphan cluster so the
+  // ~150 city pages and the vertical pages give this new hub real inbound
+  // links, and the hub links back to its vertical children.
+  'enterprise-cctv-solutions-india',
 ];
 
 export function getOrphanCrossLinks(excludeKey) {
