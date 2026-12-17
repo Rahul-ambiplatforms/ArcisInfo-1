@@ -100,6 +100,10 @@ export const dropdownData = {
         ],
       },
       {
+        label: "WiFi CCTV Camera",
+        link: "/wifi-cctv-camera",
+      },
+      {
         label: "Arcis Bridge Device",
         link: "/arcis-bridge-device",
       },
