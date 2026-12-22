@@ -38,7 +38,7 @@ const seoPageDataExpansion3 = {
   "cctv-cameras-noida": {
     "slug": "/cctv-cameras-noida",
     "title": "Best AI CCTV Cameras in Noida 2026 | ArcisAI",
-    "metaDescription": "Top AI CCTV cameras in Noida for IT parks, residential societies, and commercial complexes. Non-Chinese SoC, Made in India. ArcisAI — trusted by Noida enterprises.",
+    "metaDescription": "AI CCTV cameras in Noida for IT parks, residential societies and commercial complexes. Non-Chinese SoC, Made in India by Adiance. Get a free quote.",
     "keywords": ["CCTV camera Noida", "AI CCTV Noida", "security camera Noida", "CCTV for IT park Noida", "surveillance system Greater Noida"],
     "heroTitle": "AI CCTV Cameras for Noida — Smart City Surveillance",
     "heroSubtitle": "Non-Chinese SoC | Made in India | STQC Certified",

@@ -128,9 +128,23 @@ export function buildSeoPageSchemas({ pageData, path, areaServed } = {}) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     '@id': `${url}#breadcrumb`,
+    // WiFi audit (2026-12-12, P2-01): optional `breadcrumbParents` on an entry
+    // adds real parent pages between Home and the current page. Only use live
+    // 200 URLs there – the same list drives the visible trail.
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}/` },
-      { '@type': 'ListItem', position: 2, name: crumbName, item: url },
+      ...(pageData.breadcrumbParents || []).map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 2,
+        name: c.name,
+        item: toAbsoluteUrl(c.href),
+      })),
+      {
+        '@type': 'ListItem',
+        position: (pageData.breadcrumbParents || []).length + 2,
+        name: pageData.breadcrumbName || crumbName,
+        item: url,
+      },
     ],
   });
 
@@ -208,7 +222,10 @@ export function buildSeoPageSchemas({ pageData, path, areaServed } = {}) {
  * ("AI CCTV Banking Atm Security | Smart Surveillance | ArcisAI"), throwing
  * away the hand-written `title` and `metaDescription` on every entry.
  */
-export function buildSeoPageMetadata({ pageData, path, fallbackTitle, fallbackDescription, ogImage } = {}) {
+export function buildSeoPageMetadata({ pageData, path, fallbackTitle, fallbackDescription, ogImage: routeOgImage } = {}) {
+  // WiFi audit (2026-12-12, P2-05): an entry may set its own `ogImage`;
+  // otherwise the route's default image is used as before.
+  const ogImage = pageData?.ogImage || routeOgImage;
   const canonical = toAbsoluteUrl(path);
   const rawTitle = pageData?.title || fallbackTitle || humanizeSlug(path);
   const description = pageData?.metaDescription || fallbackDescription || '';

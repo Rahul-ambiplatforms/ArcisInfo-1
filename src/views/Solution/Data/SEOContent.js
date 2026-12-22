@@ -1,5 +1,5 @@
 export const edgeAISEO = {
-  metatitle: "Edge AI CCTV: Real-Time Intelligence Inside the Camera",
+  metatitle: "Edge AI CCTV: Real-Time AI Inside the Camera",
   metadescription:
     "Explore ArcisAI cameras with on-camera AI. Learn how edge processing works, how it differs from cloud AI, and which detections each model supports.",
   ogimage: "https://arcisai.io/images/solution_edgeai_hero.webp",
@@ -88,7 +88,7 @@ export const cloudAISEO = {
   metatitle:
     "Cloud AI CCTV Cameras for Scalable Surveillance",
   metadescription:
-    "Enhance your ArcisAI's AI CCTV cameras with CloudAI - a subscription-based alerts that unlocks advanced detections, analytics, and insights powered by the cloud.",
+    "Add CloudAI to your ArcisAI AI CCTV cameras: a subscription that unlocks advanced detections, analytics and insights powered by the cloud.",
   ogimage: "https://arcisai.io/images/solution_cloudai_hero.webp",
   canonical: "https://arcisai.io/solution/cloud-ai",
   schema: [

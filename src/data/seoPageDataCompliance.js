@@ -104,7 +104,7 @@ const seoPageDataCompliance = [
   {
     slug: 'saudi-arabia-pdpl-compliant-cctv-cameras',
     claimsReviewed: true,
-    title: 'Saudi PDPL and CCTV: What Camera Buyers Should Check | ArcisAI',
+    title: 'Saudi PDPL and CCTV: What Buyers Should Check | ArcisAI',
     metaDescription: "Saudi Arabia's Personal Data Protection Law (PDPL) covers CCTV footage of people. What it means for camera projects and what to ask your supplier.",
     heroTitle: 'Saudi Arabia PDPL and CCTV Systems: A Buyer’s Guide',
     heroSubtitle: 'Saudi Arabia',

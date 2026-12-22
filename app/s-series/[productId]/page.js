@@ -28,6 +28,32 @@ const S_SERIES_PRODUCT_IDS = new Set([
   'ai-dome-cctv-camera',
 ]);
 
+// Per-product, intent-matched SEO metadata (SEO pass 2026-12-12). Replaces the
+// old generic "{name} | S-Series AI Camera / request a recommendation" template
+// that targeted no buyer keyword. Every claim here (2K, Edge AI analytics,
+// 350° / 10× auto-tracking, 8 on-device detections, indoor/outdoor use) is taken
+// from the product's own already-published copy in Product/Data/Content.js —
+// nothing new is claimed, and specific STQC/BIS-ER cert wording is left out of
+// the metadata (compliance-owner sign-off rule). `title` is bare; the root
+// layout appends " | ArcisAI". Unlisted ids fall back to the humanizeSlug template.
+const S_SERIES_PRODUCT_META = {
+  'ai-bullet-cctv-camera': {
+    title: 'AI Bullet CCTV Camera — 2K Edge AI Outdoor Security',
+    description:
+      'ArcisAI S-Series AI bullet camera for outdoor security at homes, shops and businesses — 2K HD clarity, on-camera Edge AI analytics, event-based alerts and plug-and-play setup. Made-in-India AI CCTV.',
+  },
+  'ai-ptz-cctv-camera': {
+    title: 'AI PTZ CCTV Camera — 350° Auto-Tracking, 10× Zoom',
+    description:
+      'ArcisAI S-Series AI PTZ camera with 350° coverage, 10× digital zoom and auto-tracking for perimeters, parking and large campuses — Edge AI analytics, color night vision and two-way audio. Made-in-India AI CCTV.',
+  },
+  'ai-dome-cctv-camera': {
+    title: 'AI Dome CCTV Camera — 2K Indoor Edge AI Security',
+    description:
+      'ArcisAI S-Series AI dome camera for discreet indoor security in lobbies, offices and stores — 2K video, on-device Edge AI detections, silent IR night vision and a low-profile design. Made-in-India AI CCTV.',
+  },
+};
+
 export function generateStaticParams() {
   return Array.from(S_SERIES_PRODUCT_IDS).map((productId) => ({ productId }));
 }
@@ -44,20 +70,26 @@ export async function generateMetadata(props) {
   // title-case turning them into "Ai" / "Cctv" / "Ptz".
   const name = humanizeSlug(productId);
 
-  return {
+  // Intent-matched metadata where we have it; safe template fallback otherwise.
+  const meta = S_SERIES_PRODUCT_META[productId] ?? {
     title: `${name} | S-Series AI Camera`,
     description: `Explore the ArcisAI ${name} from the S-Series range. See available models, connectivity options and supported analytics, then request a recommendation.`,
+  };
+
+  return {
+    title: meta.title,
+    description: meta.description,
     alternates: { canonical: `https://arcisai.io/s-series/${productId}`, languages: buildHreflang(`https://arcisai.io/s-series/${productId}`) },
     openGraph: {
-      title: `${name} | S-Series AI Camera | ArcisAI`,
-      description: `ArcisAI ${name} from the S-Series range.`,
+      title: `${meta.title} | ArcisAI`,
+      description: meta.description,
       url: `https://arcisai.io/s-series/${productId}`,
       images: [{ url: '/og/s-series.jpg', width: 1200, height: 630 }],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${name} | S-Series AI Camera | ArcisAI`,
-      description: `ArcisAI ${name} from the S-Series range.`,
+      title: `${meta.title} | ArcisAI`,
+      description: meta.description,
       images: ['/og/s-series.jpg'],
     },
   };

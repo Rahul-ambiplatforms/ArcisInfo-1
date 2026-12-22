@@ -25,7 +25,7 @@ const faqSchema = {
   '@context': 'https://schema.org', '@type': 'FAQPage',
   mainEntity: [
     { '@type': 'Question', name: 'How do I become an ArcisAI CCTV dealer or distributor in India?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Apply via WhatsApp (+91 96877 79999), email marketing@arcisai.io, or the enquiry form. Share your region, business type and CCTV experience. The channel team runs a discovery call covering pricing tiers, margins, territory, MOQ and support, then onboards you with brand assets, training and demo units.' } },
+      acceptedAnswer: { '@type': 'Answer', text: 'Apply via WhatsApp (+91 75750 21188), email marketing@arcisai.io, or the enquiry form. Share your region, business type and CCTV experience. The channel team runs a discovery call covering pricing tiers, margins, territory, MOQ and support, then onboards you with brand assets, training and demo units.' } },
     { '@type': 'Question', name: 'Why sell ArcisAI CCTV cameras?',
       acceptedAnswer: { '@type': 'Answer', text: 'ArcisAI is STQC and BIS-ER (ER01:2024) certified and Made in India by Adiance Technologies. It is tender-ready for GeM, PSU and government projects that now require certified, Made-in-India CCTV, is AI-native (edge AI + ArcisGPT Gen-AI search), and offers competitive dealer economics with full sales and marketing support.' } },
     { '@type': 'Question', name: 'Who can become an ArcisAI channel partner?',

@@ -26,6 +26,32 @@ const ECO_SERIES_PRODUCT_IDS = new Set([
   'dome-cctv-camera',
 ]);
 
+// Per-product, intent-matched SEO metadata (SEO pass 2026-12-12). Replaces the
+// old generic "{name} | ECO-Series AI Camera / request a quote" template that
+// targeted no buyer keyword. Keywords here (outdoor/indoor use, 360° PTZ,
+// Full/Mini/Baby PTZ, IP66, night vision, PoE/IP/WiFi/4G) are all taken from
+// the product's own already-published copy in Product/Data/Content.js — nothing
+// new is claimed. Specific BIS-ER/STQC wording is deliberately NOT added here
+// (compliance-owner sign-off rule). `title` is bare; the root layout appends
+// " | ArcisAI". Any id without an entry falls back to the humanizeSlug template.
+const ECO_SERIES_PRODUCT_META = {
+  'bullet-cctv-camera': {
+    title: 'Eco-Series IP Bullet CCTV Camera for Outdoor Security',
+    description:
+      'ArcisAI Eco-Series IP bullet camera for long-range outdoor surveillance — IP66 weatherproof build, infrared night vision and flexible PoE / IP / WiFi / 4G connectivity. Made-in-India AI CCTV for businesses, factories and outdoor areas.',
+  },
+  'dome-cctv-camera': {
+    title: 'Eco-Series IP Dome CCTV Camera for Indoor Security',
+    description:
+      'ArcisAI Eco-Series IP dome camera for indoor and entrance monitoring — compact, discreet design with infrared night vision and PoE / IP / WiFi / 4G connectivity. Made-in-India AI CCTV for offices, shops and apartments.',
+  },
+  'ptz-cctv-camera': {
+    title: 'Eco-Series PTZ CCTV Camera — Full, Mini & Baby PTZ',
+    description:
+      'ArcisAI Eco-Series PTZ camera with 360° pan-tilt-zoom and long-range coverage — Full, Mini and Baby PTZ options with IP66 build, infrared night vision and PoE / IP / WiFi / 4G connectivity. Made-in-India AI CCTV.',
+  },
+};
+
 export function generateStaticParams() {
   return Array.from(ECO_SERIES_PRODUCT_IDS).map((productId) => ({ productId }));
 }
@@ -42,20 +68,26 @@ export async function generateMetadata(props) {
   // turning them into "Cctv" / "Ptz".
   const name = humanizeSlug(productId);
 
-  return {
+  // Intent-matched metadata where we have it; safe template fallback otherwise.
+  const meta = ECO_SERIES_PRODUCT_META[productId] ?? {
     title: `${name} | ECO-Series AI Camera`,
     description: `Explore the ArcisAI ${name} from the ECO-Series range. See available models and connectivity options, then request a quote or recommendation.`,
+  };
+
+  return {
+    title: meta.title,
+    description: meta.description,
     alternates: { canonical: `https://arcisai.io/eco-series/${productId}`, languages: buildHreflang(`https://arcisai.io/eco-series/${productId}`) },
     openGraph: {
-      title: `${name} | ECO-Series AI Camera | ArcisAI`,
-      description: `ArcisAI ${name} from the ECO-Series range.`,
+      title: `${meta.title} | ArcisAI`,
+      description: meta.description,
       url: `https://arcisai.io/eco-series/${productId}`,
       images: [{ url: '/og/eco-series.jpg', width: 1200, height: 630 }],
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${name} | ECO-Series AI Camera | ArcisAI`,
-      description: `ArcisAI ${name} from the ECO-Series range.`,
+      title: `${meta.title} | ArcisAI`,
+      description: meta.description,
       images: ['/og/eco-series.jpg'],
     },
   };

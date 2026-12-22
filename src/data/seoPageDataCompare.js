@@ -103,7 +103,7 @@ const seoPageDataCompare = {
 
   "arcisai-vs-hanwha-vision": {
     slug: "/compare/arcisai-vs-hanwha-vision",
-    title: "ArcisAI vs Hanwha Vision (Wisenet) | Edge AI Camera Comparison",
+    title: "ArcisAI vs Hanwha Vision (Wisenet) | AI Camera Comparison",
     metaDescription: "ArcisAI vs Hanwha Vision (formerly Samsung Wisenet): superior edge AI analytics, competitive pricing, and seamless cloud integration.",
     keywords: ["ArcisAI vs Hanwha Vision", "Hanwha Wisenet alternative", "Samsung Wisenet comparison", "AI camera vs Hanwha", "Wisenet alternative edge AI"],
     heroTitle: "ArcisAI vs Hanwha Vision",

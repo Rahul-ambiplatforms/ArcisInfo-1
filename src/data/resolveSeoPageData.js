@@ -17,6 +17,7 @@ import seoPageDataMaharashtraCities from './seoPageDataMaharashtraCities';
 import seoPageDataTier2Cities from './seoPageDataTier2Cities';
 import seoPageDataWifi from './seoPageDataWifi';
 import seoPageData4G from './seoPageData4G';
+import seoPageDataProjects from './seoPageDataProjects';
 import { humanizeSlug } from './buildSeoPageSchemas';
 import seoMergeRedirects from './seoMergeRedirects.json';
 
@@ -102,7 +103,7 @@ const allSeoData = {
   ...seoPageDataComplianceKeyed, ...seoPageDataExpansion2, ...seoPageDataGeoIntl,
   ...seoPageDataExpansion3, ...seoPageDataExpansion4, ...seoPageDataExpansion5,
   ...seoPageDataGujaratCities, ...seoPageDataMaharashtraCities, ...seoPageDataTier2Cities,
-  ...seoPageDataWifi, ...seoPageData4G,
+  ...seoPageDataWifi, ...seoPageData4G, ...seoPageDataProjects,
 };
 
 // ARC-011 (2026-11-16): landing pages merged into a stronger page on the same
@@ -518,6 +519,10 @@ const ORPHAN_CROSS_LINK_KEYS = [
   'best-ai-cctv-camera-india',
   'ai-surveillance-retail-footfall-analytics',
   '4g-cctv-camera',
+  // Enterprise/Project hub (added 2026-12-14): join the orphan cluster so the
+  // ~150 city pages and the vertical pages give this new hub real inbound
+  // links, and the hub links back to its vertical children.
+  'enterprise-cctv-solutions-india',
 ];
 
 export function getOrphanCrossLinks(excludeKey) {

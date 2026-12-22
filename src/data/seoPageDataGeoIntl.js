@@ -31,8 +31,8 @@ const seoPageDataGeoIntl = {
   },
   "ai-cctv-cameras-saudi-arabia": {
     slug: "/ai-cctv-cameras-saudi-arabia",
-    title: "AI CCTV Cameras in Saudi Arabia | Enterprise Security | ArcisAI",
-    metaDescription: "Advanced AI surveillance cameras for Saudi Arabia. Face recognition, ANPR, crowd analytics for Vision 2030 smart city projects. NDAA compliant enterprise solutions.",
+    title: "AI CCTV Cameras in Saudi Arabia | Enterprise | ArcisAI",
+    metaDescription: "AI surveillance cameras for Saudi Arabia: face recognition, ANPR and crowd analytics for Vision 2030 smart city projects. Enterprise solutions from ArcisAI.",
     keywords: ["CCTV cameras Saudi Arabia", "AI surveillance Riyadh", "security cameras Jeddah", "Vision 2030 surveillance", "smart city cameras KSA", "enterprise CCTV Saudi"],
     heroTitle: "AI Surveillance for Saudi Arabia's Vision 2030",
     heroSubtitle: "Enterprise Security at Scale",
@@ -60,7 +60,7 @@ const seoPageDataGeoIntl = {
   "ai-cctv-cameras-singapore": {
     slug: "/ai-cctv-cameras-singapore",
     title: "AI CCTV Cameras in Singapore | Smart Nation | ArcisAI",
-    metaDescription: "Enterprise AI surveillance for Singapore's Smart Nation initiative. Face recognition, ANPR, GenAI video analytics. PDPA compliant. Trusted by enterprise clients.",
+    metaDescription: "Enterprise AI surveillance for Singapore's Smart Nation initiative: face recognition, ANPR and GenAI video analytics. Talk to ArcisAI about PDPA needs.",
     keywords: ["CCTV cameras Singapore", "AI surveillance Singapore", "Smart Nation cameras", "PDPA compliant CCTV", "enterprise security Singapore", "face recognition Singapore"],
     heroTitle: "AI-Powered Security for Singapore's Smart Nation",
     heroSubtitle: "PDPA Compliant Enterprise Surveillance",
@@ -252,7 +252,7 @@ const seoPageDataGeoIntl = {
   "ai-cctv-cameras-houston": {
     slug: "/ai-cctv-cameras-houston",
     title: "AI CCTV Cameras in Houston | Oil & Gas Security | ArcisAI",
-    metaDescription: "AI CCTV cameras for Houston enterprises, oil & gas facilities, petrochemical plants, and corporate campuses. NDAA compliant edge AI with explosion-proof options.",
+    metaDescription: "AI CCTV cameras for Houston enterprises, oil and gas facilities, petrochemical plants and corporate campuses, with edge AI analytics from ArcisAI.",
     keywords: ["CCTV cameras Houston", "AI surveillance Houston Texas", "oil gas security cameras", "petrochemical CCTV", "enterprise cameras Houston", "NDAA compliant cameras Texas"],
     heroTitle: "AI Security Cameras for Houston & the Energy Corridor",
     heroSubtitle: "Enterprise-Grade Surveillance for Energy, Healthcare & Corporate",
@@ -281,7 +281,7 @@ const seoPageDataGeoIntl = {
 
   "ai-cctv-cameras-los-angeles": {
     slug: "/ai-cctv-cameras-los-angeles",
-    title: "AI CCTV Cameras in Los Angeles | Enterprise Security | ArcisAI",
+    title: "AI CCTV Cameras in Los Angeles | Enterprise | ArcisAI",
     metaDescription: "AI CCTV cameras for Los Angeles enterprises. NDAA and CCPA compliant with edge AI processing.",
     keywords: ["CCTV cameras Los Angeles", "AI surveillance LA", "CCPA compliant cameras", "enterprise security cameras LA", "NDAA cameras California", "smart cameras Los Angeles"],
     heroTitle: "AI Camera Solutions for Los Angeles Enterprises",

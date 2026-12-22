@@ -45,7 +45,7 @@ const seoPageData = {
   },
   "cctv-cameras-bangalore": {
     slug: "cctv-cameras-bangalore",
-    title: "AI CCTV Cameras in Bangalore | Dealer & Installation",
+    title: "AI CCTV Cameras in Bangalore | Dealer & Installer",
     metaDescription: "ArcisAI AI CCTV cameras in Bangalore: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Bangalore", "AI CCTV Bangalore", "best CCTV dealer Bangalore", "surveillance camera Bangalore", "STQC certified CCTV Bangalore", "ArcisAI Bangalore"],
     heroTitle: "AI-Powered CCTV Solutions in Bangalore",
@@ -65,7 +65,7 @@ const seoPageData = {
   },
   "cctv-cameras-hyderabad": {
     slug: "cctv-cameras-hyderabad",
-    title: "AI CCTV Cameras in Hyderabad | Dealer & Installation",
+    title: "AI CCTV Cameras in Hyderabad | Dealer & Installer",
     metaDescription: "ArcisAI AI CCTV cameras in Hyderabad: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Hyderabad", "AI CCTV Hyderabad", "best CCTV dealer Hyderabad", "surveillance camera Hyderabad", "STQC certified CCTV Hyderabad", "ArcisAI Hyderabad"],
     heroTitle: "AI-Powered CCTV Solutions in Hyderabad",
@@ -345,7 +345,7 @@ const seoPageData = {
   },
   "cctv-cameras-ghaziabad": {
     slug: "cctv-cameras-ghaziabad",
-    title: "AI CCTV Cameras in Ghaziabad | Dealer & Installation",
+    title: "AI CCTV Cameras in Ghaziabad | Dealer & Installer",
     metaDescription: "ArcisAI AI CCTV cameras in Ghaziabad: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Ghaziabad", "AI CCTV Ghaziabad", "best CCTV dealer Ghaziabad", "surveillance camera Ghaziabad", "STQC certified CCTV Ghaziabad", "ArcisAI Ghaziabad"],
     heroTitle: "AI-Powered CCTV Solutions in Ghaziabad",
@@ -425,7 +425,7 @@ const seoPageData = {
   },
   "cctv-cameras-faridabad": {
     slug: "cctv-cameras-faridabad",
-    title: "AI CCTV Cameras in Faridabad | Dealer & Installation",
+    title: "AI CCTV Cameras in Faridabad | Dealer & Installer",
     metaDescription: "ArcisAI AI CCTV cameras in Faridabad: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Faridabad", "AI CCTV Faridabad", "best CCTV dealer Faridabad", "surveillance camera Faridabad", "STQC certified CCTV Faridabad", "ArcisAI Faridabad"],
     heroTitle: "AI-Powered CCTV Solutions in Faridabad",
@@ -645,7 +645,7 @@ const seoPageData = {
   },
   "cctv-cameras-coimbatore": {
     slug: "cctv-cameras-coimbatore",
-    title: "AI CCTV Cameras in Coimbatore | Dealer & Installation",
+    title: "AI CCTV Cameras in Coimbatore | Dealers",
     metaDescription: "ArcisAI AI CCTV cameras in Coimbatore: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Coimbatore", "AI CCTV Coimbatore", "best CCTV dealer Coimbatore", "surveillance camera Coimbatore", "STQC certified CCTV Coimbatore", "ArcisAI Coimbatore"],
     heroTitle: "AI-Powered CCTV Solutions in Coimbatore",
@@ -665,7 +665,7 @@ const seoPageData = {
   },
   "cctv-cameras-jabalpur": {
     slug: "cctv-cameras-jabalpur",
-    title: "AI CCTV Cameras in Jabalpur | Dealer & Installation",
+    title: "AI CCTV Cameras in Jabalpur | Dealer & Installer",
     metaDescription: "ArcisAI AI CCTV cameras in Jabalpur: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Jabalpur", "AI CCTV Jabalpur", "best CCTV dealer Jabalpur", "surveillance camera Jabalpur", "STQC certified CCTV Jabalpur", "ArcisAI Jabalpur"],
     heroTitle: "AI-Powered CCTV Solutions in Jabalpur",
@@ -705,7 +705,7 @@ const seoPageData = {
   },
   "cctv-cameras-vijayawada": {
     slug: "cctv-cameras-vijayawada",
-    title: "AI CCTV Cameras in Vijayawada | Dealer & Installation",
+    title: "AI CCTV Cameras in Vijayawada | Dealers",
     metaDescription: "ArcisAI AI CCTV cameras in Vijayawada: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Vijayawada", "AI CCTV Vijayawada", "best CCTV dealer Vijayawada", "surveillance camera Vijayawada", "STQC certified CCTV Vijayawada", "ArcisAI Vijayawada"],
     heroTitle: "AI-Powered CCTV Solutions in Vijayawada",
@@ -865,7 +865,7 @@ const seoPageData = {
   },
   "cctv-cameras-gurugram": {
     slug: "cctv-cameras-gurugram",
-    title: "AI CCTV Cameras in Gurugram | Dealer & Installation",
+    title: "AI CCTV Cameras in Gurugram | Dealer & Installer",
     metaDescription: "ArcisAI AI CCTV cameras in Gurugram: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
     keywords: ["CCTV camera Gurugram", "AI CCTV Gurugram", "best CCTV dealer Gurugram", "surveillance camera Gurugram", "STQC certified CCTV Gurugram", "ArcisAI Gurugram"],
     heroTitle: "AI-Powered CCTV Solutions in Gurugram",
@@ -946,7 +946,7 @@ const seoPageData = {
   "cctv-cameras-thiruvananthapuram": {
     slug: "cctv-cameras-thiruvananthapuram",
     title: "AI CCTV Cameras in Thiruvananthapuram | ArcisAI Dealer",
-    metaDescription: "ArcisAI AI CCTV cameras in Thiruvananthapuram: Made in India, BIS-ER certified, with edge AI and cloud VMS. S-Series & ECO-Series. Get a free installation quote.",
+    metaDescription: "ArcisAI AI CCTV cameras in Thiruvananthapuram: Made in India, BIS-ER certified, edge AI and cloud VMS. S-Series and ECO-Series. Get a free quote.",
     keywords: ["CCTV camera Thiruvananthapuram", "AI CCTV Thiruvananthapuram", "best CCTV dealer Thiruvananthapuram", "surveillance camera Thiruvananthapuram", "STQC certified CCTV Thiruvananthapuram", "ArcisAI Thiruvananthapuram"],
     heroTitle: "AI-Powered CCTV Solutions in Thiruvananthapuram",
     heroSubtitle: "India's Most Advanced AI Surveillance — Now in Thiruvananthapuram",
@@ -1110,8 +1110,8 @@ const seoPageData = {
   },
   "government-defense-cctv": {
     slug: "government-defense-cctv",
-    title: "Government & Defense AI CCTV Solutions | Surveillance",
-    metaDescription: "ArcisAI STQC-certified surveillance for government buildings and defense installations. STQC certified, edge AI analytics, cloud VMS with ArcisGPT. Made in India.",
+    title: "Government & Defense AI CCTV Solutions",
+    metaDescription: "ArcisAI surveillance for government buildings and defence sites: BIS-ER certified cameras, STQC-certified VMS, edge AI analytics and ArcisGPT. Made in India.",
     keywords: ["government CCTV","defense surveillance","STQC camera","ArcisAI","STQC certified","AI surveillance India"],
     heroTitle: "AI Surveillance for Government & Defense",
     heroSubtitle: "Intelligent Security Tailored for Government & Defense Operations",
@@ -1231,7 +1231,7 @@ const seoPageData = {
   "best-ai-cctv-brand-india": {
     slug: "best-ai-cctv-brand-india",
     title: "Best AI CCTV Brand in India 2026",
-    metaDescription: "Looking for the best AI CCTV brand in India? ArcisAI delivers AI-native cameras, STQC and BIS-ER certification, ArcisGPT Gen AI, and Made-in-India manufacturing.",
+    metaDescription: "Looking for the best AI CCTV brand in India? ArcisAI offers AI-native cameras, BIS-ER and STQC certifications, ArcisGPT Gen AI and Made-in-India manufacturing.",
     keywords: ["best AI CCTV brand India", "best CCTV brand India 2026", "AI CCTV India", "top CCTV brand India"],
     heroTitle: "Best AI CCTV Brand in India",
     heroSubtitle: "AI-Native, Certified, Made in India",
@@ -1291,7 +1291,7 @@ const seoPageData = {
   "best-enterprise-cctv-india": {
     slug: "best-enterprise-cctv-india",
     // SEO fix (2026-11-14, ARC-006): 1,297 impressions / 2 clicks at pos 4.1 in 28d.
-    title: "Best Enterprise CCTV in India (2026): How to Choose | ArcisAI",
+    title: "Best Enterprise CCTV in India 2026: How to Choose | ArcisAI",
     metaDescription: "Compare enterprise CCTV options in India on AI analytics, VMS, STQC/BIS-ER certification and support – and see the questions to ask every vendor.",
     keywords: ["enterprise CCTV India", "enterprise AI surveillance", "business CCTV India", "scalable CCTV India"],
     heroTitle: "Best Enterprise AI Surveillance in India",
@@ -1311,8 +1311,8 @@ const seoPageData = {
   },
   "ai-cctv-alternative-india": {
     slug: "ai-cctv-alternative-india",
-    title: "Best AI CCTV Alternative for Indian Businesses 2026 | ArcisAI",
-    metaDescription: "Switching to AI CCTV? ArcisAI is the AI-native, STQC and BIS-ER certified, Made-in-India choice, with ArcisGPT Gen AI, edge processing, and an Indian support team.",
+    title: "AI CCTV Alternative for Indian Businesses 2026 | ArcisAI",
+    metaDescription: "Switching to AI CCTV? ArcisAI is an AI-native, BIS-ER and STQC certified, Made-in-India choice, with ArcisGPT Gen AI, edge processing and Indian support.",
     keywords: ["AI CCTV alternative", "best CCTV alternative India", "AI surveillance alternative", "switch to AI CCTV"],
     heroTitle: "The AI-Native CCTV Alternative",
     heroSubtitle: "Upgrade to Certified, AI-First Surveillance",
@@ -1393,7 +1393,7 @@ const seoPageData = {
   "indian-vs-chinese-cctv": {
     slug: "indian-vs-chinese-cctv",
     title: "Indian vs Chinese CCTV Brands: 2026 Comparison | ArcisAI",
-    metaDescription: "Compare Indian CCTV Brands vs Chinese CCTV Brands: features, pricing, AI capabilities, certifications. Find out which is better for your surveillance needs in India.",
+    metaDescription: "Indian vs Chinese CCTV brands compared: features, AI capabilities, certifications and pricing approach. See which fits your surveillance needs in India.",
     keywords: ["indian vs chinese cctv", "Indian CCTV Brands vs Chinese CCTV Brands", "Chinese CCTV Brands alternative", "best CCTV India 2026"],
     heroTitle: "Indian CCTV Brands vs Chinese CCTV Brands",
     heroSubtitle: "Which Is the Better Choice for AI Surveillance in India?",
@@ -1586,8 +1586,8 @@ const seoPageData = {
     cta: {title: "Find ArcisAI Dealer in Telangana", description: "Connect with your nearest authorized partner.", buttonText: "Find Dealer", buttonLink: "/contact-us?state=telangana"}
   },
   "delhi-ncr": {
-    slug: "delhi-ncr", title: "AI CCTV Cameras in Delhi NCR | ArcisAI Dealers & Installation",
-    metaDescription: "ArcisAI AI CCTV cameras across Delhi NCR — New Delhi, Noida, Gurugram, Ghaziabad, Faridabad. STQC certified, Made in India. Dealer network, installation, cloud VMS.",
+    slug: "delhi-ncr", title: "AI CCTV in Delhi NCR | Dealers & Installation | ArcisAI",
+    metaDescription: "ArcisAI AI CCTV cameras across Delhi NCR: New Delhi, Noida, Gurugram, Ghaziabad and Faridabad. Made in India. Dealers, installation and cloud VMS.",
     keywords: ["CCTV camera Delhi NCR", "AI surveillance Delhi NCR", "CCTV dealer Delhi NCR", "ArcisAI Delhi NCR", "STQC certified camera Delhi NCR"],
     heroTitle: "AI CCTV Solutions Across Delhi NCR", heroSubtitle: "India's Most Advanced Surveillance — Now Statewide in Delhi NCR",
     heroDescription: "ArcisAI serves New Delhi, Noida, Gurugram, Ghaziabad, Faridabad and all major cities in Delhi NCR. STQC certified AI cameras with cloud VMS and ArcisGPT.",

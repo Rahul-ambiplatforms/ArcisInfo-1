@@ -22,7 +22,9 @@ const organizationSchema = {
   alternateName: ['Arcis AI', 'ArcisAI by Adiance Technologies'],
   legalName: 'Adiance Technologies Private Limited',
   url: SITE,
-  logo: `${SITE}/assets/logo.webp`,
+  // WiFi audit (2026-12-12, P0-01): /assets/logo.webp returned 404. Square
+  // 512x512 PNG of the ArcisAI wordmark on the site's dark background.
+  logo: `${SITE}/logo-arcisai-512.png`,
   foundingDate: '2021', // ArcisAI brand launch; parent Adiance founded 2003 (below)
   slogan: 'Engineered in India. Certified in India. Built for India.',
   description:

@@ -8,7 +8,7 @@ const seoPageDataGujaratCities = {
   // AHMEDABAD — ArcisAI headquarters city; corporate, industrial, residential
   "cctv-cameras-ahmedabad": {
     slug: "cctv-cameras-ahmedabad",
-    title: "AI CCTV Cameras in Ahmedabad | BIS-ER & STQC Certified | ArcisAI",
+    title: "AI CCTV Cameras in Ahmedabad | BIS-ER Certified | ArcisAI",
     metaDescription: "ArcisAI AI CCTV in Ahmedabad — BIS-ER (R-72003735) & STQC-certified VMS, 8 edge AI detections, ArcisGPT. Headquartered in Ahmedabad. Request a site survey.",
     keywords: [
       "CCTV camera Ahmedabad", "AI CCTV Ahmedabad", "BIS certified CCTV Ahmedabad",
@@ -86,8 +86,8 @@ const seoPageDataGujaratCities = {
   // SURAT — Diamond & textile capital; high-value asset protection focus
   "cctv-cameras-surat": {
     slug: "cctv-cameras-surat",
-    title: "AI CCTV Cameras in Surat | Diamond & Textile Security | ArcisAI",
-    metaDescription: "ArcisAI AI CCTV in Surat — protect diamond polishing units, textile mills & retail. BIS-ER certified, STQC-approved VMS, 8 edge AI detections. Request a site survey.",
+    title: "AI CCTV Cameras in Surat | Diamond & Textile | ArcisAI",
+    metaDescription: "ArcisAI AI CCTV in Surat for diamond polishing units, textile mills and retail. BIS-ER certified cameras and STQC-certified VMS. Request a site survey.",
     keywords: [
       "CCTV camera Surat", "AI CCTV Surat", "diamond unit security Surat",
       "CCTV for textile factory Surat", "BIS certified CCTV Surat",
@@ -165,7 +165,7 @@ const seoPageDataGujaratCities = {
   "cctv-cameras-vadodara": {
     slug: "cctv-cameras-vadodara",
     title: "AI CCTV Cameras in Vadodara | Industrial Security | ArcisAI",
-    metaDescription: "ArcisAI AI CCTV in Vadodara — BIS-ER certified, STQC-approved VMS for GIDC Nandesari petrochemical, pharma & enterprise campuses. 8 edge AI detections. Free quote.",
+    metaDescription: "ArcisAI AI CCTV in Vadodara: BIS-ER certified cameras and STQC-certified VMS for GIDC Nandesari petrochemical, pharma and enterprise campuses. Free quote.",
     keywords: [
       "CCTV camera Vadodara", "AI CCTV Vadodara", "industrial CCTV Nandesari GIDC",
       "security camera Vadodara", "BIS certified CCTV Vadodara", "CCTV for petrochemical plant",
@@ -242,7 +242,7 @@ const seoPageDataGujaratCities = {
   // RAJKOT — Manufacturing SMEs, engineering clusters, auto-components
   "cctv-cameras-rajkot": {
     slug: "cctv-cameras-rajkot",
-    title: "AI CCTV Cameras in Rajkot | SME & Engineering Security | ArcisAI",
+    title: "AI CCTV Cameras in Rajkot | SME & Engineering | ArcisAI",
     metaDescription: "ArcisAI AI CCTV in Rajkot — BIS-ER certified, STQC-approved VMS for manufacturing SMEs, engineering workshops & auto-component units. 8 edge AI detections.",
     keywords: [
       "CCTV camera Rajkot", "AI CCTV Rajkot", "security camera Rajkot",
@@ -320,7 +320,7 @@ const seoPageDataGujaratCities = {
   // GANDHINAGAR — State capital, GIFT City, smart-city ICCC, government
   "cctv-cameras-gandhinagar": {
     slug: "cctv-cameras-gandhinagar",
-    title: "AI CCTV Cameras in Gandhinagar | GIFT City & Smart City | ArcisAI",
+    title: "AI CCTV in Gandhinagar | GIFT City & Smart City | ArcisAI",
     metaDescription: "ArcisAI AI CCTV in Gandhinagar — BIS-ER & STQC-certified for GIFT City, state govt, ICCC smart-city. Made in India, edge AI, GeM listed. Request a site survey.",
     keywords: [
       "CCTV camera Gandhinagar", "AI CCTV Gandhinagar", "GIFT City security camera",
