@@ -523,6 +523,12 @@ const ORPHAN_CROSS_LINK_KEYS = [
   // ~150 city pages and the vertical pages give this new hub real inbound
   // links, and the hub links back to its vertical children.
   'enterprise-cctv-solutions-india',
+  // WiFi hub (added 2026-12-23): the hub had in-body links only from the small
+  // WiFi cluster + the nav. Joining the orphan cluster gives it real in-content
+  // inbound links from the ~150 city pages too. It is also a WIFI_CLUSTER key,
+  // and isWifiClusterKey() is checked first in app/[slug]/page.js, so the hub's
+  // OWN related block still uses getWifiLinks() — only other pages gain a link to it.
+  'wifi-cctv-camera',
 ];
 
 export function getOrphanCrossLinks(excludeKey) {
