@@ -10,7 +10,9 @@ export const EVENT_DATES_SHORT = "8–9 Jan 2027";
 export const EVENT_CITY = "Rajkot";
 export const EVENT_BOOTH = "Booth B1";
 export const EVENT_VENUE = "Orbit Ground, Rajkot";
-export const EVENT_POSTER = "/images/event_popup_sssa_2027.webp";
+// New file name for each poster change: /images is cached for 30 days, so
+// overwriting the old file would keep showing the old poster.
+export const EVENT_POSTER = "/images/event_popup_sssa_2027_v2.webp";
 export const EVENT_POSTER_ALT =
   "ArcisAI at SSSA Business Expo 2027, Orbit Ground, Rajkot, Booth B1";
 // Printed as "Lead Source" in the booking email, so the team can tell these
