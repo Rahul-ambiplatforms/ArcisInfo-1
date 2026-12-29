@@ -13,8 +13,9 @@ import { isEventLive } from '@/src/data/currentEvent';
 const Footer = dynamic(() => import('@/src/Components/Footer/Footer'), { ssr: true });
 
 // Set to true to show the event banner. It also hides itself once the event in
-// src/data/currentEvent.js is over.
-const SHOW_EVENT_BANNER = true;
+// src/data/currentEvent.js is over. Off for SSSA Business Expo 2027: only the
+// popup is wanted, and the banner makes the header taller and shifts the page.
+const SHOW_EVENT_BANNER = false;
 
 /**
  * ClientLayout renders the global Header and Footer around every public page.

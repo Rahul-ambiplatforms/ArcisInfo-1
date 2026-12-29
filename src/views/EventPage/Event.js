@@ -8,7 +8,7 @@ import EventHeroSection from "./Components/HeroSection";
 import CustomButton from "../../Components/CustomButton";
 import { EventData } from "./Data/Content";
 import { EventSEO } from "./Data/SEOContent";
-import { EVENT_NAME, isEventLive } from "../../data/currentEvent";
+import { EVENT_NAME, EVENT_BOOTH, EVENT_CITY, EVENT_DATES_SHORT, EVENT_VENUE, isEventLive } from "../../data/currentEvent";
 
 const EventCarousel = dynamic(() => import("./Components/EventCarousel"));
 const CTAButton     = dynamic(() => import("../../Components/CTAButton"));
@@ -41,20 +41,21 @@ const UpcomingEventBanner = () => {
           <VStack align={{ base: 'center', md: 'flex-start' }} spacing={2} textAlign={{ base: 'center', md: 'left' }}>
             <HStack spacing={2} color="#A4FF79">
               <Icon as={MdPlace} />
-              <Text fontWeight="bold" letterSpacing="wide" fontSize="sm">UPCOMING · BOOTH E-10 · NEW DELHI · 3–5 DEC 2026</Text>
+              <Text fontWeight="bold" letterSpacing="wide" fontSize="sm" textTransform="uppercase">
+                Upcoming · {EVENT_BOOTH} · {EVENT_CITY} · {EVENT_DATES_SHORT}
+              </Text>
             </HStack>
             <Heading as="h2" size="md" color="white" fontWeight="700">ArcisAI at {EVENT_NAME}</Heading>
             <Text color="whiteAlpha.700" fontSize="sm" maxW="520px">
-              Live demos of our AI-powered cameras and NVRs at Bharat Mandapam, New Delhi.
+              Live demos of our AI-powered cameras and NVRs at {EVENT_VENUE}.
             </Text>
           </VStack>
+          {/* No event landing page for SSSA, so only the booking button (the
+              IFSEC card also linked to /ifsec-india-2026). */}
           <VStack spacing={2} align={{ base: 'center', md: 'flex-end' }}>
             <CustomButton onClick={onOpen} width="220px" height="46px" fontSize="15px" fontWeight="600" hoverBorderColor="#A4FF79">
               Book a Meeting Slot
             </CustomButton>
-            <CLink as={NextLink} href="/ifsec-india-2026" color="#A4FF79" textDecoration="underline" fontSize="sm" _hover={{ color: '#C7FFB0' }}>
-              View the IFSEC India 2026 page &rarr;
-            </CLink>
           </VStack>
         </Flex>
       </Container>

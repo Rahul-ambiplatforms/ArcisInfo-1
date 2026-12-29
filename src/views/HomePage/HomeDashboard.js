@@ -11,7 +11,6 @@ import { homeSEO } from "./Data/SEOContent";
 import BISHeroSlide from "./Components/BISHeroSlide";
 import Event from "../Events/Event";
 import CertStatement from "@/src/Components/CertStatement";
-import IfsecPopupGate from "@/src/Components/IfsecPopupGate";
 
 const bisSlide = {
   id: "bis",
@@ -86,10 +85,10 @@ const HomeDashboard = () => {
         />
       ))}
       <PageContentWrapper noPadding>
-        {/* T15 — IFSEC popup now opens after 10s / 50% scroll, home only, once */}
-        <IfsecPopupGate bare>
-          {(close) => <Event isOpen onClose={close} />}
-        </IfsecPopupGate>
+        {/* Event popup (SSSA Business Expo 2027): opens on load, once per visit,
+            until the event in src/data/currentEvent.js ends. To delay it again
+            (10 s / 50% scroll, as for IFSEC), wrap it in IfsecPopupGate. */}
+        <Event />
         <HeroSectionCarousel data={heroSlides} />
         <ProductList />
         <Certifications />

@@ -4,25 +4,27 @@ import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { Box } from "@chakra-ui/react";
 import { useDelayedPopup } from "@/src/hooks/useDelayedPopup";
+import { EVENT_NAME, EVENT_END } from "@/src/data/currentEvent";
 
-// T15 — Calmer IFSEC India 2026 popup. Wraps the EXISTING popup; it does not
-// change the popup's design, text, form, images or WhatsApp link — it only
-// controls WHEN it appears: home ("/") only, after 10 s or 50% scroll, once per
-// visitor (hidden 7 days after showing), and never after 5 Dec 2026.
+// T15 — Calmer event popup (built for IFSEC India 2026). Wraps the EXISTING
+// popup; it does not change the popup's design, text, form, images or WhatsApp
+// link — it only controls WHEN it appears: home ("/") only, after 10 s or 50%
+// scroll, once per visitor (hidden 7 days after showing), and never after the
+// event in src/data/currentEvent.js ends.
 // Use `bare` when the existing popup already draws its own overlay/centred box
 // (ArcisAI's popup is a Chakra Modal, so pass `bare`).
-const IFSEC_END = "2026-12-05T23:59:59+05:30";
+// Not used for SSSA Business Expo 2027, whose popup opens on load.
 
 export default function IfsecPopupGate({ children, bare = false }) {
   const pathname = usePathname();
   const isHome = pathname === "/";
 
   const { open, close } = useDelayedPopup({
-    storageKey: "arcisai_ifsec2026_popup_seen",
+    storageKey: `arcisai_event_popup_seen_${EVENT_NAME}`,
     delayMs: 10000,
     scrollRatio: 0.5,
     snoozeDays: 7,
-    endDate: IFSEC_END,
+    endDate: EVENT_END,
     enabled: isHome,
   });
 
@@ -43,7 +45,7 @@ export default function IfsecPopupGate({ children, bare = false }) {
     <Box
       role="dialog"
       aria-modal="true"
-      aria-label="Meet ArcisAI at IFSEC India 2026"
+      aria-label={`Meet ArcisAI at ${EVENT_NAME}`}
       position="fixed"
       inset="0"
       zIndex={1000}

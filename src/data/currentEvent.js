@@ -3,16 +3,22 @@
 // and the "Upcoming" card on /event (src/views/EventPage/Event.js) all read
 // from here. Swap these values when the next expo comes around.
 
-export const EVENT_NAME = "IFSEC India 2026";
-export const EVENT_DATES = ["3rd Dec 2026", "4th Dec 2026", "5th Dec 2026"];
-export const EVENT_BOOTH = "Booth E-10";
-export const EVENT_VENUE = "Bharat Mandapam, New Delhi";
-export const EVENT_POSTER = "/images/event_popup_ifsec_2026.webp";
+export const EVENT_NAME = "SSSA Business Expo 2027";
+export const EVENT_DATES = ["8th Jan 2027", "9th Jan 2027"];
+// Short forms for the /event card label.
+export const EVENT_DATES_SHORT = "8–9 Jan 2027";
+export const EVENT_CITY = "Rajkot";
+export const EVENT_BOOTH = "Booth B1";
+export const EVENT_VENUE = "Orbit Ground, Rajkot";
+export const EVENT_POSTER = "/images/event_popup_sssa_2027.webp";
 export const EVENT_POSTER_ALT =
-  "ArcisAI at IFSEC India 2026, Bharat Mandapam, New Delhi, Booth E-10";
+  "ArcisAI at SSSA Business Expo 2027, Orbit Ground, Rajkot, Booth B1";
+// Printed as "Lead Source" in the booking email, so the team can tell these
+// bookings apart from other forms.
+export const EVENT_LEAD_TYPE = "Arcis Website-(SSSA Business Expo 2027)";
 
 // End of the last show day, India time. After this the banner, the popup and
 // the /event card switch themselves off, so nobody has to remember to.
-export const EVENT_END = new Date("2026-12-05T23:59:59+05:30");
+export const EVENT_END = new Date("2027-01-09T23:59:59+05:30");
 
 export const isEventLive = (now = new Date()) => now <= EVENT_END;

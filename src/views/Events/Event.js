@@ -29,18 +29,22 @@ import EventIcon from "../../Components/Icons/event_close.svg";
 // Current event details live in src/data/currentEvent.js — swap them there when
 // the next expo comes around. Previous posters stay in /public/images.
 import {
+  EVENT_NAME,
   EVENT_DATES,
   EVENT_BOOTH,
   EVENT_VENUE,
   EVENT_POSTER,
   EVENT_POSTER_ALT,
+  EVENT_LEAD_TYPE,
   isEventLive,
 } from "../../data/currentEvent";
 
 // Set to true to auto-open the popup on first page load. When false the modal
 // still works in controlled mode (the header banner's CTA passes isOpen/onClose).
 // Either way it stops auto-opening once the event is over (isEventLive).
-const SHOW_EVENT_POPUP_ON_LOAD = false; // T15 — popup is now controlled by IfsecPopupGate (10s / 50% scroll, home only, once)
+// SSSA Business Expo 2027: opens straight away on the homepage, once per visit.
+// (For IFSEC it was delayed by IfsecPopupGate: 10 s / 50% scroll.)
+const SHOW_EVENT_POPUP_ON_LOAD = true;
 
 // "Who you are" options. Sent to the backend as `customerType`, the same field
 // name the Contact Us form uses.
@@ -142,8 +146,12 @@ const Event = ({ isOpen: controlledIsOpen, onClose: controlledOnClose }) => {
       name: formData.name,
       email: formData.email,
       phone: formData.phone,
-      slot: `${formData.date} at ${formData.time}`,
+      // The event name goes in the slot text and the lead source, two rows the
+      // booking email already prints, so the team can see which expo the
+      // booking is for. formType stays "Event" (subject "Event Booking").
+      slot: `${EVENT_NAME} – ${formData.date} at ${formData.time}`,
       customerType: formData.customerType,
+      leadType: EVENT_LEAD_TYPE,
       formType: "Event",
     };
 
